@@ -191,6 +191,18 @@ class SchematicBuilder:
         )
         self.register(
             SymDef(
+                "Auto:CMC_CAN",
+                "L",
+                [
+                    PinDef("1", "L1_A", "left"),
+                    PinDef("2", "L2_A", "left"),
+                    PinDef("3", "L2_B", "right"),
+                    PinDef("4", "L1_B", "right"),
+                ],
+            )
+        )
+        self.register(
+            SymDef(
                 "Auto:PESD1CAN",
                 "D",
                 [
@@ -467,28 +479,28 @@ class SchematicBuilder:
             )
         )
 
-        # MAX9926UAEE/V+ (QSOP-16)
+        # MAX9926UAEE/V+ (QSOP-16 — Exact Analog Devices Datasheet Pinout)
         self.register(
             SymDef(
                 "Auto:MAX9926UAEE",
                 "U",
                 [
-                    PinDef("1", "IN1P", "left"),
-                    PinDef("2", "IN1N", "left"),
-                    PinDef("3", "INTTHRS1", "left"),
-                    PinDef("4", "EXT1", "left"),
-                    PinDef("5", "BIAS1", "left"),
-                    PinDef("6", "DIRN1", "left"),
-                    PinDef("7", "COUT1", "right"),
-                    PinDef("8", "GND", "left"),
-                    PinDef("9", "COUT2", "right"),
-                    PinDef("10", "DIRN2", "right"),
-                    PinDef("11", "BIAS2", "right"),
-                    PinDef("12", "EXT2", "right"),
-                    PinDef("13", "INTTHRS2", "right"),
-                    PinDef("14", "IN2N", "left"),
-                    PinDef("15", "IN2P", "left"),
-                    PinDef("16", "VCC", "right"),
+                    PinDef("1", "INT_THRS1", "left"),
+                    PinDef("2", "EXT1", "left"),
+                    PinDef("3", "BIAS1", "left"),
+                    PinDef("4", "COUT1", "right"),
+                    PinDef("5", "COUT2", "right"),
+                    PinDef("6", "BIAS2", "left"),
+                    PinDef("7", "EXT2", "left"),
+                    PinDef("8", "INT_THRS2", "left"),
+                    PinDef("9", "IN2P", "left"),
+                    PinDef("10", "IN2N", "left"),
+                    PinDef("11", "GND", "right"),
+                    PinDef("12", "DIRN", "right"),
+                    PinDef("13", "ZERO_EN", "right"),
+                    PinDef("14", "VCC", "right"),
+                    PinDef("15", "IN1N", "left"),
+                    PinDef("16", "IN1P", "left"),
                 ],
             )
         )
@@ -518,35 +530,35 @@ class SchematicBuilder:
             )
         )
 
-        # DRV8873SPWPRQ1 (HTSSOP-24-1EP: 24 pins + EP pin 25 = PGND)
+        # DRV8873SPWPRQ1 (HTSSOP-24-1EP — Exact TI SPI Variant Datasheet Pinout)
         drv_left = [
-            PinDef("1", "VM1", "left"),
-            PinDef("2", "VM2", "left"),
-            PinDef("3", "CPH", "left"),
-            PinDef("4", "CPL", "left"),
-            PinDef("5", "VCP", "left"),
-            PinDef("6", "GND1", "left"),
-            PinDef("7", "DVDD", "left"),
-            PinDef("8", "nSLEEP", "left"),
+            PinDef("1", "DVDD", "left"),
+            PinDef("2", "nFAULT", "left"),
+            PinDef("3", "SDO", "left"),
+            PinDef("4", "SDI", "left"),
+            PinDef("5", "SCLK", "left"),
+            PinDef("6", "nSCS", "left"),
+            PinDef("7", "IN1", "left"),
+            PinDef("8", "IN2", "left"),
             PinDef("9", "DISABLE", "left"),
-            PinDef("10", "nFAULT", "left"),
-            PinDef("11", "nSCS", "left"),
-            PinDef("12", "SCLK", "left"),
+            PinDef("10", "IPROPI1", "left"),
+            PinDef("11", "nSLEEP", "left"),
+            PinDef("12", "IPROPI2", "left"),
             PinDef("25", "EP_PGND", "left"),
         ]
         drv_right = [
-            PinDef("13", "SDI", "right"),
-            PinDef("14", "SDO", "right"),
-            PinDef("15", "IN1", "right"),
-            PinDef("16", "IN2", "right"),
-            PinDef("17", "IPROPI1", "right"),
-            PinDef("18", "IPROPI2", "right"),
-            PinDef("19", "PGND1", "right"),
-            PinDef("20", "OUT1_A", "right"),
-            PinDef("21", "OUT1_B", "right"),
-            PinDef("22", "OUT2_A", "right"),
-            PinDef("23", "OUT2_B", "right"),
-            PinDef("24", "PGND2", "right"),
+            PinDef("13", "VM1", "right"),
+            PinDef("14", "OUT2_A", "right"),
+            PinDef("15", "OUT2_B", "right"),
+            PinDef("16", "SRC1", "right"),
+            PinDef("17", "SRC2", "right"),
+            PinDef("18", "OUT1_A", "right"),
+            PinDef("19", "OUT1_B", "right"),
+            PinDef("20", "VM2", "right"),
+            PinDef("21", "VCP", "right"),
+            PinDef("22", "CPH", "right"),
+            PinDef("23", "CPL", "right"),
+            PinDef("24", "GND", "right"),
         ]
         self.register(SymDef("Auto:DRV8873SPWPRQ1", "U", drv_left + drv_right))
 
@@ -951,17 +963,17 @@ def build_esp32s3_automotive_expander() -> SchematicBuilder:
         335, 105,
         {
             "1": "AGND", "2": "+3V3", "3": "ESP_EN",
-            "4": "CAN_TX", "5": "CAN_RX", "6": "PULSE_1",
+            "4": "CAN_TX", "5": "CAN_RX", "6": "PULSE_MCU_1",
             "7": "HS_PWM_1", "8": "HS_PWM_2", "9": "HS_PWM_3", "10": "HS_PWM_4",
             "11": "HB1_IN1", "12": "I2C_SDA", "13": "USB_DN_MCU", "14": "USB_DP_MCU",
             "15": "IGN_SENSE", "16": None,  # GPIO46 unused strapping
             "17": "I2C_SCL", "18": "SPI_SCLK", "19": "SPI_MOSI", "20": "SPI_MISO", "21": "CS_SHIFT",
-            "22": "CS_HB1", "23": "CS_HB2", "24": "PULSE_3", "25": "PULSE_4",
+            "22": "CS_HB1", "23": "CS_HB2", "24": "PULSE_MCU_3", "25": "PULSE_MCU_4",
             "26": None,  # GPIO45 unused strapping
             "27": "ESP_BOOT",
             "28": None, "29": None, "30": None,  # GPIO35..37 Octal PSRAM forbidden
             "31": "HB1_IN2", "32": "HB2_IN1", "33": "HB2_IN2",
-            "34": "HB_nFAULT", "35": "PULSE_2",
+            "34": "HB_nFAULT", "35": "PULSE_MCU_2",
             "36": "UART_RXD0", "37": "UART_TXD0",
             "38": "HS34_IS", "39": "HS12_IS",
             "40": "AGND", "41": "AGND",
@@ -983,6 +995,11 @@ def build_esp32s3_automotive_expander() -> SchematicBuilder:
         410, 75, {"1": "ESP_BOOT", "2": "AGND"},
     ))
     b.add_component(ComponentInstance(
+        "R_BOOT", "Auto:R", "10k", "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-0710KL", "MCU",
+        410, 95, {"1": "+3V3", "2": "ESP_BOOT"},
+        description="External EMI-Safe Pull-up for GPIO0 BOOT Strapping Pin",
+    ))
+    b.add_component(ComponentInstance(
         "C_MCU1", "Auto:C", "10uF", "Capacitor_SMD:C_0805_2012Metric", "Murata", "GCM21BR71C106KE22L", "MCU",
         445, 75, {"1": "+3V3", "2": "AGND"},
     ))
@@ -997,30 +1014,59 @@ def build_esp32s3_automotive_expander() -> SchematicBuilder:
         mount_type="THT",
     ))
 
-    # CAN Transceiver TCAN1044AVDRQ1 + PESD1CAN + 120R Termination Jumper
+    # CAN Transceiver TCAN1044AVDRQ1 + Decoupling + CMC (ACT45B) + PESD1CAN + Split 60.4R Termination
     b.add_component(ComponentInstance(
         "U_CAN", "Auto:TCAN1044AVDRQ1", "TCAN1044AVDRQ1",
         "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", "Texas Instruments", "TCAN1044AVDRQ1", "CAN",
-        430, 165,
+        410, 165,
         {"1": "CAN_TX", "2": "AGND", "3": "+5V", "4": "CAN_RX",
-         "5": "+3V3", "6": "CAN_L", "7": "CAN_H", "8": "AGND"},
+         "5": "+3V3", "6": "CANL_INT", "7": "CANH_INT", "8": "AGND"},
         description="Automotive CAN FD Transceiver +/-58V Fault Protected",
+    ))
+    b.add_component(ComponentInstance(
+        "C_CAN5V", "Auto:C", "100nF 50V",
+        "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H104KA57D", "CAN",
+        455, 138, {"1": "+5V", "2": "AGND"},
+    ))
+    b.add_component(ComponentInstance(
+        "C_CAN3V", "Auto:C", "100nF 50V",
+        "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H104KA57D", "CAN",
+        490, 138, {"1": "+3V3", "2": "AGND"},
+    ))
+    b.add_component(ComponentInstance(
+        "L_CAN_CMC", "Auto:CMC_CAN", "ACT45B-510-2P",
+        "Inductor_SMD:L_CommonModeChoke_Coilcraft_1812CAN", "TDK", "ACT45B-510-2P-TL003", "CAN",
+        460, 165, {"1": "CANH_INT", "2": "CANL_INT", "3": "CAN_L", "4": "CAN_H"},
+        description="AEC-Q200 51uH Automotive CAN Common-Mode Choke",
     ))
     b.add_component(ComponentInstance(
         "D_CAN_ESD", "Auto:PESD1CAN", "PESD1CAN",
         "Package_TO_SOT_SMD:SOT-23", "Nexperia", "PESD1CAN,215", "CAN",
-        480, 160, {"1": "CAN_H", "2": "CAN_L", "3": "PGND"},
+        515, 165, {"1": "CAN_H", "2": "CAN_L", "3": "PGND"},
         description="Automotive CAN Bus ESD Protection ISO 10605",
     ))
     b.add_component(ComponentInstance(
-        "R_CAN_TERM", "Auto:R", "120R 1206",
-        "Resistor_SMD:R_1206_3216Metric", "Yageo", "AC1206FR-07120RL", "CAN",
-        480, 190, {"1": "CAN_H", "2": "CAN_TERM_SW"},
+        "R_CANT1", "Auto:R", "60.4R 1206",
+        "Resistor_SMD:R_1206_3216Metric", "Yageo", "AC1206FR-0760R4L", "CAN",
+        445, 195, {"1": "CAN_H", "2": "CAN_SPLIT"},
+        description="Split CAN Termination Half 1 (60.4 Ohm)",
+    ))
+    b.add_component(ComponentInstance(
+        "R_CANT2", "Auto:R", "60.4R 1206",
+        "Resistor_SMD:R_1206_3216Metric", "Yageo", "AC1206FR-0760R4L", "CAN",
+        480, 195, {"1": "CAN_SPLIT", "2": "CAN_TERM_SW"},
+        description="Split CAN Termination Half 2 (60.4 Ohm)",
+    ))
+    b.add_component(ComponentInstance(
+        "C_CANT", "Auto:C", "4.7nF 50V",
+        "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H472KA37D", "CAN",
+        515, 195, {"1": "CAN_SPLIT", "2": "PGND"},
+        description="Split CAN Termination Common-Mode RF Filter Cap",
     ))
     b.add_component(ComponentInstance(
         "J_CAN_TERM", "Auto:Jumper_2", "CAN_120R",
         "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical", "Amphenol", "68000-102HLF", "CAN",
-        515, 190, {"1": "CAN_TERM_SW", "2": "CAN_L"},
+        550, 195, {"1": "CAN_TERM_SW", "2": "CAN_L"},
         mount_type="THT",
     ))
 
@@ -1060,6 +1106,11 @@ def build_esp32s3_automotive_expander() -> SchematicBuilder:
     b.add_component(ComponentInstance(
         "D_VBUS", "Auto:D", "1N5819HW", "Diode_SMD:D_SOD-123", "Diodes Inc.", "1N5819HW-7-F", "USB",
         490, 225, {"1": "+5V", "2": "USB_VBUS"},
+    ))
+    b.add_component(ComponentInstance(
+        "C_VBUS", "Auto:C", "1uF 16V", "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71C105KA64D", "USB",
+        525, 225, {"1": "USB_VBUS", "2": "AGND"},
+        description="USB-C VBUS Decoupling Cap",
     ))
 
     # =========================================================================
@@ -1102,133 +1153,178 @@ def build_esp32s3_automotive_expander() -> SchematicBuilder:
          "6": "ADC_IN7", "7": "ADC_IN8", "8": "5V_REF", "9": "I2C_SDA_5V", "10": "I2C_SCL_5V"},
     ))
 
-    # 74HC595 #1 for 8x NTC P-MOSFET Pull-ups
+    # 74HC595 #1 for 8x NTC Back-to-Back P-MOSFET Pull-ups + Power-On Reset (SR_POR)
     b.add_component(ComponentInstance(
-        "U_SR1", "Auto:74HC595D", "74HC595D (NTC)",
-        "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm", "Nexperia", "74HC595D,118", "ANALOG",
+        "R_SR_POR", "Auto:R", "10k",
+        "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-0710KL", "ANALOG",
+        175, 360, {"1": "+5V", "2": "SR_POR"},
+        description="74HC595 Power-On Reset Pull-up (prevents boot glitches)",
+    ))
+    b.add_component(ComponentInstance(
+        "C_SR_POR", "Auto:C", "100nF 50V",
+        "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H104KA57D", "ANALOG",
+        175, 380, {"1": "SR_POR", "2": "AGND"},
+        description="74HC595 Power-On Reset Delay Cap",
+    ))
+    b.add_component(ComponentInstance(
+        "C_SR1", "Auto:C", "100nF 50V",
+        "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H104KA57D", "ANALOG",
+        175, 405, {"1": "+5V", "2": "AGND"},
+        description="U_SR1 74HCT595D Local VCC Decoupling",
+    ))
+    b.add_component(ComponentInstance(
+        "U_SR1", "Auto:74HC595D", "74HCT595D (NTC)",
+        "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm", "Nexperia", "74HCT595D,118", "ANALOG",
         215, 385,
         {
             "1": "NTC_G2", "2": "NTC_G3", "3": "NTC_G4", "4": "NTC_G5",
             "5": "NTC_G6", "6": "NTC_G7", "7": "NTC_G8", "8": "AGND",
-            "9": "SR_CHAIN", "10": "+5V", "11": "SPI_SCLK", "12": "CS_SHIFT",
+            "9": "SR_CHAIN", "10": "SR_POR", "11": "SPI_SCLK", "12": "CS_SHIFT",
             "13": "AGND", "14": "SPI_MOSI", "15": "NTC_G1", "16": "+5V",
         },
+        description="TTL-Input 3.3V->5V Shift Register for NTC Pull-ups",
     ))
 
-    # 8x Analog Protection + P-MOSFET NTC Pull-up Channels
+    # 8x Analog Protection (Split 4.7k + BAV99 Low-Leakage + 4.7k + 470k) + Back-to-Back -60V NTC Pull-ups
     for ch in range(1, 9):
         row = (ch - 1) // 2
         col = (ch - 1) % 2
-        bx = 285 + col * 140
-        by = 320 + row * 40
+        bx = 270 + col * 185
+        by = 312 + row * 40
         b.add_component(ComponentInstance(
-            f"R_AIN_S{ch}", "Auto:R", "10k 0805",
-            "Resistor_SMD:R_0805_2012Metric", "Yageo", "AC0805FR-0710KL", "ANALOG",
-            bx, by, {"1": f"AIN_{ch}", "2": f"ADC_IN{ch}"},
+            f"R_AINA{ch}", "Auto:R", "4.7k 0805",
+            "Resistor_SMD:R_0805_2012Metric", "Yageo", "AC0805FR-074K7L", "ANALOG",
+            bx, by, {"1": f"AIN_{ch}", "2": f"AIN_CLMP{ch}"},
+            description="Input Surge Limiting Resistor (4.7k 0805)",
         ))
         b.add_component(ComponentInstance(
-            f"R_AIN_PD{ch}", "Auto:R", "180k",
-            "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-07180KL", "ANALOG",
-            bx + 28, by, {"1": f"ADC_IN{ch}", "2": "AGND"},
+            f"D_AIN{ch}", "Auto:BAT54S", "BAV99",
+            "Package_TO_SOT_SMD:SOT-23", "Nexperia", "BAV99,215", "ANALOG",
+            bx + 28, by, {"1": "AGND", "2": "5V_REF", "3": f"AIN_CLMP{ch}"},
+            description="AEC-Q101 Low-Leakage Dual Silicon Clamp (<5nA @ 25C)",
+        ))
+        b.add_component(ComponentInstance(
+            f"R_AINB{ch}", "Auto:R", "4.7k 0603",
+            "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-074K7L", "ANALOG",
+            bx + 56, by, {"1": f"AIN_CLMP{ch}", "2": f"ADC_IN{ch}"},
+            description="Secondary ADC Pin Current Limiter (limits ESD diode <85uA @ +24V)",
+        ))
+        b.add_component(ComponentInstance(
+            f"R_AIN_PD{ch}", "Auto:R", "470k",
+            "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-07470KL", "ANALOG",
+            bx + 84, by - 10, {"1": f"ADC_IN{ch}", "2": "AGND"},
         ))
         b.add_component(ComponentInstance(
             f"C_AIN{ch}", "Auto:C", "100nF",
             "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H104KA57D", "ANALOG",
-            bx + 56, by, {"1": f"ADC_IN{ch}", "2": "AGND"},
+            bx + 84, by + 12, {"1": f"ADC_IN{ch}", "2": "AGND"},
+        ))
+        # Back-to-back common-source -60V AEC-Q101 P-MOSFETs (blocks +24V backfeed into 5V_REF)
+        b.add_component(ComponentInstance(
+            f"Q_NTCA{ch}", "Auto:PMOS_SOT23", "SQ2309ES",
+            "Package_TO_SOT_SMD:SOT-23", "Vishay", "SQ2309ES-T1_GE3", "ANALOG",
+            bx + 116, by - 10, {"1": f"NTC_G{ch}", "2": f"NTC_MID{ch}", "3": "5V_REF"},
+            description="AEC-Q101 -60V P-MOSFET NTC Pull-up (Reverse-Blocking Pair A)",
         ))
         b.add_component(ComponentInstance(
-            f"D_AIN{ch}", "Auto:BAT54S", "BAT54S",
-            "Package_TO_SOT_SMD:SOT-23", "Nexperia", "BAT54S,215", "ANALOG",
-            bx + 84, by, {"1": "AGND", "2": "5V_REF", "3": f"ADC_IN{ch}"},
+            f"Q_NTCB{ch}", "Auto:PMOS_SOT23", "SQ2309ES",
+            "Package_TO_SOT_SMD:SOT-23", "Vishay", "SQ2309ES-T1_GE3", "ANALOG",
+            bx + 150, by - 10, {"1": f"NTC_G{ch}", "2": f"NTC_MID{ch}", "3": f"NTC_SW{ch}"},
+            description="AEC-Q101 -60V P-MOSFET NTC Pull-up (Forward-Blocking Pair B)",
         ))
         b.add_component(ComponentInstance(
-            f"Q_NTC{ch}", "Auto:PMOS_SOT23", "DMG2305UX",
-            "Package_TO_SOT_SMD:SOT-23", "Diodes Inc.", "DMG2305UX-7", "ANALOG",
-            bx + 112, by - 8, {"1": f"NTC_G{ch}", "2": "5V_REF", "3": f"NTC_SW{ch}"},
-            description="P-Channel MOSFET High-Side NTC Pull-up Switch",
-        ))
-        b.add_component(ComponentInstance(
-            f"R_NTC{ch}", "Auto:R", "2.49k 0.1%",
-            "Resistor_SMD:R_0603_1608Metric", "Vishay", "TNPW06032K49BEEA", "ANALOG",
-            bx + 112, by + 12, {"1": f"NTC_SW{ch}", "2": f"AIN_{ch}"},
+            f"R_NTC{ch}", "Auto:R", "2.49k 0.1% 1206",
+            "Resistor_SMD:R_1206_3216Metric", "Vishay", "TNPW12062K49BEEA", "ANALOG",
+            bx + 132, by + 12, {"1": f"NTC_SW{ch}", "2": f"AIN_{ch}"},
+            description="0.1% Precision Thin-Film 1206 NTC Pull-up (Survives +24V Short)",
         ))
 
     # =========================================================================
-    # BLOCK 4: 4x PULSE INPUTS (2x MAX9926UAEE/V+ + 33k HV + SW_DIP_x04 Bypass)
+    # BLOCK 4: 4x PULSE INPUTS (2x MAX9926UAEE/V+ Mode A2 + 33k HV + 47pF + Hall Pull-up DIP)
     # =========================================================================
-    b.add_section_title(570, 20, "4. 4x PULSE DUAL-MODE INPUTS (2x MAX9926UAEE/V+ VR +/-200V + HALL/DIGITAL BYPASS)")
+    b.add_section_title(570, 20, "4. 4x PULSE DUAL-MODE INPUTS (2x MAX9926UAEE/V+ MODE A2 VR +/-200V + HALL/ETHANOL PULL-UP)")
 
     for idx, chs in enumerate([(1, 2), (3, 4)], start=1):
         c1, c2 = chs
-        y0 = 70 + (idx - 1) * 95
+        y0 = 76 + (idx - 1) * 96
         b.add_component(ComponentInstance(
             f"U_VR{idx}", "Auto:MAX9926UAEE", "MAX9926UAEE/V+",
             "Package_SO:QSOP-16_3.9x4.9mm_P0.635mm", "Analog Devices", "MAX9926UAEE/V+", "PULSE",
-            635, y0,
+            640, y0,
             {
-                "1": f"VR{c1}_INP", "2": f"VR{c1}_INN", "3": "AGND", "4": "AGND",
-                "5": "AGND", "6": "AGND", "7": f"VR_OUT{c1}", "8": "AGND",
-                "9": f"VR_OUT{c2}", "10": "AGND", "11": "AGND", "12": "AGND",
-                "13": "AGND", "14": f"VR{c2}_INN", "15": f"VR{c2}_INP", "16": "+5V",
+                "1": "AGND", "2": None, "3": f"VR{c1}_BIAS", "4": f"PULSE_MCU_{c1}",
+                "5": f"PULSE_MCU_{c2}", "6": f"VR{c2}_BIAS", "7": None, "8": "AGND",
+                "9": f"VR{c2}_INP", "10": f"VR{c2}_INN", "11": "AGND", "12": None,
+                "13": "+5V", "14": "+5V", "15": f"VR{c1}_INN", "16": f"VR{c1}_INP",
             },
+            description="Dual Automotive VR/Hall Sensor Interface (Mode A2 Adaptive Peak)",
+        ))
+        b.add_component(ComponentInstance(
+            f"C_VRVCC{idx}", "Auto:C", "100nF 50V",
+            "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H104KA57D", "PULSE",
+            705, y0 - 30, {"1": "+5V", "2": "AGND"},
         ))
         for j, ch in enumerate((c1, c2)):
-            ry = y0 - 20 + j * 40
+            ry = y0 - 16 + j * 38
             b.add_component(ComponentInstance(
                 f"R_VRP{ch}", "Auto:R", "33k 1206 HV",
                 "Resistor_SMD:R_1206_3216Metric", "Yageo", "AC1206FR-0733KL", "PULSE",
-                580, ry - 8, {"1": f"PULSE_{ch}", "2": f"VR{ch}_INP"},
+                580, ry - 10, {"1": f"PULSE_EXT_{ch}", "2": f"VR{ch}_INP"},
             ))
             b.add_component(ComponentInstance(
                 f"R_VRN{ch}", "Auto:R", "33k 1206 HV",
                 "Resistor_SMD:R_1206_3216Metric", "Yageo", "AC1206FR-0733KL", "PULSE",
-                580, ry + 10, {"1": "AGND", "2": f"VR{ch}_INN"},
+                580, ry + 8, {"1": "AGND", "2": f"VR{ch}_INN"},
             ))
             b.add_component(ComponentInstance(
-                f"R_PBYP{ch}", "Auto:R", "10k",
-                "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-0710KL", "PULSE",
-                705, ry - 8, {"1": f"PULSE_{ch}", "2": f"DIG_P{ch}"},
+                f"C_VRDIF{ch}", "Auto:C", "47pF 50V C0G",
+                "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM1885C1H470JA16D", "PULSE",
+                705, ry - 10, {"1": f"VR{ch}_INP", "2": f"VR{ch}_INN"},
+                description="Differential RF Noise Filter (fc ~ 51kHz with 2x33k)",
             ))
             b.add_component(ComponentInstance(
-                f"D_PBYP{ch}", "Auto:D", "BZX84-C3V3",
-                "Package_TO_SOT_SMD:SOT-23", "Nexperia", "BZX84-C3V3,215", "PULSE",
-                740, ry - 8, {"1": f"DIG_P{ch}", "2": "AGND"},
+                f"C_VRBIAS{ch}", "Auto:C", "100nF 50V",
+                "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H104KA57D", "PULSE",
+                705, ry + 8, {"1": f"VR{ch}_BIAS", "2": "AGND"},
+                description="MAX9926 Internal 2.46V Bias Bypass Cap",
             ))
             b.add_component(ComponentInstance(
                 f"R_VR_PU{ch}", "Auto:R", "4.7k",
                 "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-074K7L", "PULSE",
-                705, ry + 10, {"1": "+3V3", "2": f"VR_OUT{ch}"},
+                745, ry - 10, {"1": "+3V3", "2": f"PULSE_MCU_{ch}"},
+                description="3.3V Pull-up for MAX9926 Open-Drain COUT",
+            ))
+            b.add_component(ComponentInstance(
+                f"R_HALL_PU{ch}", "Auto:R", "4.7k 1206",
+                "Resistor_SMD:R_1206_3216Metric", "Yageo", "AC1206FR-074K7L", "PULSE",
+                745, ry + 8, {"1": f"HALL_PU_SW{ch}", "2": f"PULSE_EXT_{ch}"},
+                description="Switchable +5V Pull-up for Open-Collector Hall / Ethanol Sensors",
             ))
 
     b.add_component(ComponentInstance(
-        "SW_PULSE_MODE", "Auto:SW_DIP_x04", "VR/HALL_BYPASS",
+        "SW_PULSE_MODE", "Auto:SW_DIP_x04", "HALL_PU_EN",
         "Button_Switch_SMD:SW_DIP_SPSTx04_Slide_6.7x11.72mm_W6.73mm_P2.54mm_LowProfile_JPin",
         "CTS", "218-4LPST", "PULSE",
-        785, 115,
-        {"1": "DIG_P1", "2": "DIG_P2", "3": "DIG_P3", "4": "DIG_P4",
-         "8": "PULSE_1", "7": "PULSE_2", "6": "PULSE_3", "5": "PULSE_4"},
+        795, 118,
+        {"1": "+5V", "2": "+5V", "3": "+5V", "4": "+5V",
+         "8": "HALL_PU_SW1", "7": "HALL_PU_SW2", "6": "HALL_PU_SW3", "5": "HALL_PU_SW4"},
+        description="4-Ch DIP Switch: OFF=VR (+/-200V), ON=Hall/Flex-Fuel +5V Pull-up",
     ))
-    for ch in range(1, 5):
-        b.add_component(ComponentInstance(
-            f"R_VROUT{ch}", "Auto:R", "1k",
-            "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-071KL", "PULSE",
-            785, 155 + (ch - 1) * 16, {"1": f"VR_OUT{ch}", "2": f"PULSE_{ch}"},
-        ))
 
     # =========================================================================
     # BLOCK 5: 4x HIGH-SIDE 12V OUTPUTS (2x BTS7008-2EPA, EP -> VBAT_PROT!)
     # =========================================================================
-    b.add_section_title(570, 240, "5. 4x HIGH-SIDE +12V 7.5A OUTPUTS (2x BTS7008-2EPA | EP -> VBAT_PROT | IS -> ADC1)")
+    b.add_section_title(640, 240, "5. 4x HIGH-SIDE +12V 7.5A OUTPUTS (2x BTS7008-2EPA | EP -> VBAT_PROT | GND-LOSS PROT)")
 
     for idx, (c0, c1, is_net) in enumerate([(1, 2, "HS12_IS"), (3, 4, "HS34_IS")], start=1):
         y0 = 295 + (idx - 1) * 90
         b.add_component(ComponentInstance(
             f"U_HS{idx}", "Auto:BTS7008-2EPA", "BTS7008-2EPA",
             "Package_SO:Infineon_PG-TSDSO-14-22", "Infineon", "BTS7008-2EPA", "HIGHSIDE",
-            630, y0,
+            675, y0,
             {
-                "1": "PGND", "2": f"HS_PWM_{c0}", "3": "+3V3", "4": is_net,
-                "5": "BTS7008_DSEL", "6": f"HS_PWM_{c1}", "7": None,
+                "1": "PGND", "2": f"HS_INP_{c0}", "3": f"HS_DEN_{idx}", "4": is_net,
+                "5": f"HS_DSEL_{idx}", "6": f"HS_INP_{c1}", "7": None,
                 "8": f"HS_OUT_{c1}", "9": f"HS_OUT_{c1}", "10": f"HS_OUT_{c1}",
                 "11": None,
                 "12": f"HS_OUT_{c0}", "13": f"HS_OUT_{c0}", "14": f"HS_OUT_{c0}",
@@ -1236,101 +1332,155 @@ def build_esp32s3_automotive_expander() -> SchematicBuilder:
             },
             description="Dual 8mOhm Automotive High-Side PROFET+2",
         ))
+        # Infineon GND-loss protection series resistors (4.7k on IN0, IN1, DEN, DSEL)
+        b.add_component(ComponentInstance(
+            f"R_HSIN{c0}", "Auto:R", "4.7k", "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-074K7L", "HIGHSIDE",
+            745, y0 - 30, {"1": f"HS_PWM_{c0}", "2": f"HS_INP_{c0}"},
+        ))
+        b.add_component(ComponentInstance(
+            f"R_HSIN{c1}", "Auto:R", "4.7k", "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-074K7L", "HIGHSIDE",
+            785, y0 - 30, {"1": f"HS_PWM_{c1}", "2": f"HS_INP_{c1}"},
+        ))
+        b.add_component(ComponentInstance(
+            f"R_HSDEN{idx}", "Auto:R", "4.7k", "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-074K7L", "HIGHSIDE",
+            745, y0 + 32, {"1": "+3V3", "2": f"HS_DEN_{idx}"},
+        ))
+        b.add_component(ComponentInstance(
+            f"R_HSDS{idx}", "Auto:R", "4.7k", "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-074K7L", "HIGHSIDE",
+            785, y0 + 32, {"1": "BTS7008_DSEL", "2": f"HS_DSEL_{idx}"},
+        ))
         b.add_component(ComponentInstance(
             f"R_IS{idx}", "Auto:R", "1k 1%",
             "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-071KL", "HIGHSIDE",
-            700, y0 - 10, {"1": is_net, "2": "AGND"},
+            745, y0 - 10, {"1": is_net, "2": "AGND"},
         ))
         b.add_component(ComponentInstance(
             f"D_IS{idx}", "Auto:D", "BZX84-C3V3",
             "Package_TO_SOT_SMD:SOT-23", "Nexperia", "BZX84-C3V3,215", "HIGHSIDE",
-            740, y0 - 10, {"1": is_net, "2": "AGND"},
+            785, y0 - 10, {"1": is_net, "2": "AGND"},
         ))
         b.add_component(ComponentInstance(
             f"C_HS{idx}", "Auto:C", "100nF 50V",
             "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H104KA57D", "HIGHSIDE",
-            700, y0 + 15, {"1": "VBAT_PROT", "2": "PGND"},
+            745, y0 + 12, {"1": "VBAT_PROT", "2": "PGND"},
+        ))
+        b.add_component(ComponentInstance(
+            f"C_HSO{c0}", "Auto:C", "10nF 50V",
+            "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H103KA37D", "HIGHSIDE",
+            785, y0 + 12, {"1": f"HS_OUT_{c0}", "2": "PGND"},
+            description="ISO 10605 Output ESD Cap (Infineon Recommended)",
+        ))
+        b.add_component(ComponentInstance(
+            f"C_HSO{c1}", "Auto:C", "10nF 50V",
+            "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H103KA37D", "HIGHSIDE",
+            820, y0 + 12, {"1": f"HS_OUT_{c1}", "2": "PGND"},
+            description="ISO 10605 Output ESD Cap (Infineon Recommended)",
         ))
 
     # =========================================================================
-    # BLOCK 6: 2x H-BRIDGE / 4x PUSH-PULL (2x DRV8873SPWPRQ1, SPI + PWM + nFAULT)
+    # BLOCK 6: 2x H-BRIDGE / 4x PUSH-PULL (2x DRV8873SPWPRQ1, Exact HTSSOP-24 + 5V->3.3V SDO)
     # =========================================================================
-    b.add_section_title(20, 480, "6. 2x H-BRIDGE / 4x PUSH-PULL (2x DRV8873SPWPRQ1 AEC-Q100 SPI)")
+    b.add_section_title(20, 480, "6. 2x H-BRIDGE / 4x PUSH-PULL (2x DRV8873SPWPRQ1 AEC-Q100 SPI + 5V->3.3V SDO DIVIDER)")
 
     for idx in (1, 2):
-        x0 = 85 + (idx - 1) * 160
+        x0 = 85 + (idx - 1) * 165
         b.add_component(ComponentInstance(
             f"U_HB{idx}", "Auto:DRV8873SPWPRQ1", "DRV8873SPWPRQ1",
             "Package_SO:HTSSOP-24-1EP_4.4x7.8mm_P0.65mm_EP3.2x5mm",
             "Texas Instruments", "DRV8873SPWPRQ1", "HBRIDGE",
             x0, 535,
             {
-                "1": "VBAT_PROT", "2": "VBAT_PROT",
-                "3": f"HB{idx}_CPH", "4": f"HB{idx}_CPL", "5": f"HB{idx}_VCP",
-                "6": "PGND", "7": f"HB{idx}_DVDD", "8": "+3V3", "9": "PGND",
-                "10": "HB_nFAULT", "11": f"CS_HB{idx}", "12": "SPI_SCLK",
-                "13": "SPI_MOSI", "14": "SPI_MISO",
-                "15": f"HB{idx}_IN1", "16": f"HB{idx}_IN2",
-                "17": f"HB{idx}_IP1", "18": f"HB{idx}_IP2",
-                "19": "PGND",
-                "20": f"HB_OUT_{idx}A", "21": f"HB_OUT_{idx}A",
-                "22": f"HB_OUT_{idx}B", "23": f"HB_OUT_{idx}B",
+                "1": f"HB{idx}_DVDD", "2": "HB_nFAULT", "3": "SPI_MISO_5V",
+                "4": "SPI_MOSI", "5": "SPI_SCLK", "6": f"CS_HB{idx}",
+                "7": f"HB{idx}_IN1", "8": f"HB{idx}_IN2", "9": "PGND",
+                "10": f"HB{idx}_IP1", "11": "+3V3", "12": f"HB{idx}_IP2",
+                "13": "VBAT_PROT",
+                "14": f"HB_OUT_{idx}B", "15": f"HB_OUT_{idx}B",
+                "16": "PGND", "17": "PGND",
+                "18": f"HB_OUT_{idx}A", "19": f"HB_OUT_{idx}A",
+                "20": "VBAT_PROT",
+                "21": f"HB{idx}_VCP", "22": f"HB{idx}_CPH", "23": f"HB{idx}_CPL",
                 "24": "PGND", "25": "PGND",
             },
-            description="10A Peak Automotive H-Bridge Driver with SPI",
+            description="10A Peak Automotive H-Bridge Driver with SPI (Exact HTSSOP-24 Pinout)",
         ))
         b.add_component(ComponentInstance(
             f"C_HB{idx}_CP", "Auto:C", "47nF 50V",
             "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H473KA55D", "HBRIDGE",
-            x0 + 60, 510, {"1": f"HB{idx}_CPH", "2": f"HB{idx}_CPL"},
+            x0 + 60, 505, {"1": f"HB{idx}_CPH", "2": f"HB{idx}_CPL"},
         ))
         b.add_component(ComponentInstance(
             f"C_HB{idx}_VCP", "Auto:C", "1uF 16V",
             "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71C105KA64D", "HBRIDGE",
-            x0 + 60, 528, {"1": f"HB{idx}_VCP", "2": "VBAT_PROT"},
+            x0 + 60, 523, {"1": f"HB{idx}_VCP", "2": "VBAT_PROT"},
         ))
         b.add_component(ComponentInstance(
             f"C_HB{idx}_DVDD", "Auto:C", "1uF 16V",
             "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71C105KA64D", "HBRIDGE",
-            x0 + 60, 546, {"1": f"HB{idx}_DVDD", "2": "PGND"},
+            x0 + 60, 541, {"1": f"HB{idx}_DVDD", "2": "PGND"},
         ))
         b.add_component(ComponentInstance(
             f"R_HB{idx}_IP1", "Auto:R", "1.5k",
             "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-071K5L", "HBRIDGE",
-            x0 + 60, 564, {"1": f"HB{idx}_IP1", "2": "PGND"},
+            x0 + 60, 560, {"1": f"HB{idx}_IP1", "2": "PGND"},
         ))
         b.add_component(ComponentInstance(
             f"R_HB{idx}_IP2", "Auto:R", "1.5k",
             "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-071K5L", "HBRIDGE",
-            x0 + 95, 564, {"1": f"HB{idx}_IP2", "2": "PGND"},
+            x0 + 95, 560, {"1": f"HB{idx}_IP2", "2": "PGND"},
         ))
         b.add_component(ComponentInstance(
             f"C_HB{idx}_BULK", "Auto:CP", "100uF 50V",
             "Capacitor_SMD:CP_Elec_10x10.5", "Nichicon", "UCW1H101MCL1GS", "HBRIDGE",
-            x0 + 95, 520, {"1": "VBAT_PROT", "2": "PGND"},
+            x0 + 95, 515, {"1": "VBAT_PROT", "2": "PGND"},
+        ))
+        b.add_component(ComponentInstance(
+            f"C_HB{idx}_VM", "Auto:C", "100nF 50V",
+            "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H104KA57D", "HBRIDGE",
+            x0 + 95, 538, {"1": "VBAT_PROT", "2": "PGND"},
+            description="DRV8873 Local VM High-Frequency Ceramic Bypass",
         ))
 
     b.add_component(ComponentInstance(
         "R_NFAULT", "Auto:R", "10k",
         "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-0710KL", "HBRIDGE",
-        380, 520, {"1": "+3V3", "2": "HB_nFAULT"},
+        388, 505, {"1": "+3V3", "2": "HB_nFAULT"},
+    ))
+    b.add_component(ComponentInstance(
+        "R_MISOA", "Auto:R", "1.8k 1%",
+        "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-071K8L", "HBRIDGE",
+        388, 526, {"1": "SPI_MISO_5V", "2": "SPI_MISO"},
+        description="5V->3.23V Fast Level-Shift Divider Top for DRV8873S SDO",
+    ))
+    b.add_component(ComponentInstance(
+        "R_MISOB", "Auto:R", "3.3k 1%",
+        "Resistor_SMD:R_0603_1608Metric", "Yageo", "AC0603FR-073K3L", "HBRIDGE",
+        388, 548, {"1": "SPI_MISO", "2": "PGND"},
+        description="5V->3.23V Fast Level-Shift Divider Bottom for DRV8873S SDO",
     ))
 
     # =========================================================================
-    # BLOCK 7: 7x LOW-SIDE 5A CONTINUOUS OUTPUTS (U_SR2 74HC595D + 7x Infineon BTF3035EJ)
+    # BLOCK 7: 7x LOW-SIDE 5A CONTINUOUS OUTPUTS (U_SR2 74HCT595D + 7x Infineon BTF3035EJ)
     # =========================================================================
-    b.add_section_title(420, 445, "7. 7x LOW-SIDE 5A OUTPUTS (74HC595D #2 + 7x Infineon BTF3035EJ HITFET+ AEC-Q100) & BTS7008 DSEL")
+    b.add_section_title(420, 445, "7. 7x LOW-SIDE 5A OUTPUTS (74HCT595D #2 + 7x Infineon BTF3035EJ HITFET+ AEC-Q100) & BTS7008 DSEL")
 
     b.add_component(ComponentInstance(
-        "U_SR2", "Auto:74HC595D", "74HC595D (DIG+DSEL)",
-        "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm", "Nexperia", "74HC595D,118", "LOWSIDE",
+        "C_SR2", "Auto:C", "100nF 50V",
+        "Capacitor_SMD:C_0603_1608Metric", "Murata", "GCM188R71H104KA57D", "LOWSIDE",
+        455, 472, {"1": "+5V", "2": "PGND"},
+        description="U_SR2 74HCT595D Local VCC Decoupling",
+    ))
+    b.add_component(ComponentInstance(
+        "U_SR2", "Auto:74HC595D", "74HCT595D (DIG+DSEL)",
+        "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm", "Nexperia", "74HCT595D,118", "LOWSIDE",
         455, 520,
         {
             "1": "DIG_IN2", "2": "DIG_IN3", "3": "DIG_IN4", "4": "DIG_IN5",
             "5": "DIG_IN6", "6": "DIG_IN7", "7": "BTS7008_DSEL", "8": "PGND",
-            "9": None, "10": "+5V", "11": "SPI_SCLK", "12": "CS_SHIFT",
+            "9": None, "10": "SR_POR", "11": "SPI_SCLK", "12": "CS_SHIFT",
             "13": "PGND", "14": "SR_CHAIN", "15": "DIG_IN1", "16": "+5V",
         },
+        description="TTL-Input 3.3V->5V Shift Register for Low-Side 5A Drivers & DSEL",
     ))
     for ch in range(1, 8):
         ry = 468 + (ch - 1) * 20
@@ -1381,7 +1531,7 @@ def build_esp32s3_automotive_expander() -> SchematicBuilder:
             "5": "5V_REF", "6": "AGND", "7": "CAN_H", "8": "CAN_L",
             "9": "AIN_1", "10": "AIN_2", "11": "AIN_3", "12": "AIN_4",
             "13": "AIN_5", "14": "AIN_6", "15": "AIN_7", "16": "AIN_8",
-            "17": "PULSE_1", "18": "PULSE_2", "19": "PULSE_3", "20": "PULSE_4",
+            "17": "PULSE_EXT_1", "18": "PULSE_EXT_2", "19": "PULSE_EXT_3", "20": "PULSE_EXT_4",
             "21": "HS_OUT_1", "22": "HS_OUT_2", "23": "HS_OUT_3", "24": "HS_OUT_4",
             "25": "HB_OUT_1A", "26": "HB_OUT_1B", "27": "HB_OUT_2A", "28": "HB_OUT_2B",
             "29": "DIG_OUT_1", "30": "DIG_OUT_2", "31": "DIG_OUT_3", "32": "DIG_OUT_4",

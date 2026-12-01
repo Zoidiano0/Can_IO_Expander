@@ -4,7 +4,7 @@
 
 ## 1. Resumen y Alcance
 - **Proyecto**: Módulo automotriz / motorsport de expansión de E/S sobre bus CAN de alta velocidad (250 kbps / 500 kbps / 1 Mbps, compatible CAN FD).
-- **Hardware**: PCB única de **4 capas** (`FR-4`, `1.6 mm`, `1 oz`, acabado **ENIG**), SMD de grado automotriz (**AEC-Q100 Grado 1/2** en integrados críticos), gabinete de aluminio IP68 con conector **AMPSEAL 35-Pin** (`TE_776164-1`).
+- **Hardware**: PCB única de **4 capas** (`FR-4`, `1.6 mm`, **`1 oz` externas + `1 oz` internas**, acabado **ENIG**), SMD de grado automotriz (**AEC-Q100 Grado 1/2** en integrados críticos), gabinete de aluminio IP68 con conector **AMPSEAL 35-Pin** (`TE_776164-1`).
 - **Manufactura**: Fabricación y ensamblaje llave en mano (**Turnkey PCBA**) en **PCBWay** con política estricta **No Substitution** para componentes automotrices `-Q1`.
 
 ## 2. Estándares Eléctricos y Ambientales
@@ -27,12 +27,12 @@
 | Sensor Supply `5V_REF` (`300mA`) | 1 | `TPS7B4253QDDARQ1` | `Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm` | **Upgrade 300mA Off-Board Tracking LDO AEC-Q100**: 45V VIN, protección short-to-battery/GND, tracking `±4mV` a `+5V`, apagado automático `<5µA` + `SMAJ5.0A` |
 | ADC 16-bit (`AIN_1..8`) | 2 | `ADS1115QDGSRQ1` | `Package_SO:TSSOP-10_3x3mm_P0.5mm` | I2C `0x48` y `0x49` |
 | Level Shifter I2C | 1 | `PCA9306DCUR` | `Package_SO:VSSOP-8_2.3x2mm_P0.5mm` | `GPIO8` (SDA), `GPIO9` (SCL) |
-| Clamp `AIN_1..8` | 8 | `BAT54S` | `Package_TO_SOT_SMD:SOT-23` | `10kΩ` (0805) serie + `180kΩ` a `AGND` + `100nF` (0603) |
-| Pull-up NTC (`2.49kΩ 0.1%`) | 1 + 8 | `74HC595D` + 8× `DMG2305UX` (o `BSS84`) | `SOIC-16` + `SOT-23` | **Mejora #2**: MOSFET canal P en lado alto (activo en bajo desde `74HC595D`) |
-| Acondicionador VR/Hall | 2 | `MAX9926UAEE/V+` | `Package_SO:QSOP-16_3.9x4.9mm_P0.635mm` | `33kΩ` (1206) serie + bypass VR/Digital (`SW_DIP_x04`, `10kΩ` + `BZX84-C3V3`) |
+| Clamp `AIN_1..8` | 8 | `BAV99,215` (AEC-Q101) | `Package_TO_SOT_SMD:SOT-23` | **Precisión 16-bit en calor**: Baja fuga (`<5 nA` @25 °C) + split `4.7 kΩ` (0805) → `BAV99` → `4.7 kΩ` (0603) + `470 kΩ` pull-down + `100 nF` (`f_c ≈ 173 Hz`) |
+| Pull-up NTC (`2.49kΩ 0.1% 1206`) | 1 + 16 | `74HCT595D` + 16× `SQ2309ES-T1_GE3` (8 pares back-to-back) + `TNPW12062K49BEEA` | `SOIC-16` + `SOT-23` + `R_1206` | **Hardening + TTL 3.3V→5V**: `74HCT595D` (`V_IH=2.0V` para SPI 3.3V), P-MOSFETs `-60 V` back-to-back, resistor `1206` y POR RC en `SRCLR` |
+| Acondicionador VR/Hall | 2 | `MAX9926UAEE/V+` | `Package_SO:QSOP-16_3.9x4.9mm_P0.635mm` | **Mode A2 verificado**: Pinout QSOP-16 exacto, `33kΩ` (1206 HV) + `47pF` C0G dif. (`f_c ≈ 51kHz`), `100nF` en `BIAS1/2` y `VCC`, `SW_DIP_x04` habilita pull-up `4.7kΩ` (1206) a `+5V` para Hall / Flex-Fuel Ethanol |
 | High-Side 12V (`HS_OUT_1..4`) | 2 | `BTS7008-2EPA` | `Package_SO:TSDSO-14-1EP_3.9x4.9mm_P0.65mm_EP2.9x3.4mm` | **Mejora #3 y #4**: Thermal pad a **`VS` (`VBAT_PWR`)**; `IS` a `GPIO1`/`GPIO2` (ADC1) con `1kΩ`+clamp; `DSEL` desde `74HC595D` bit 15 |
 | H-Bridge / Push-Pull | 2 | `DRV8873SPWPRQ1` | `Package_SO:HTSSOP-24-1EP_4.4x7.8mm_P0.65mm_EP3.4x5.2mm` | Thermal pad a `PGND`; SPI + PWM + `nFAULT` open-drain compartido |
-| Low-Side (`DIG_OUT_1..7`) | 7 + 1 | `BTF3035EJ` + `74HC595D` | `Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm` + `SOIC-16` | **Upgrade 5 A cont.**: Infineon HITFET+ AEC-Q100, 35 mΩ (`~0.88 W @ 5 A`), active clamp (~40 V), current limit (~14 A), thermal shutdown w/ auto-restart, slew-rate control (`10 kΩ` SRP), EP = `OUT` |
+| Low-Side (`DIG_OUT_1..7`) | 7 + 1 | `BTF3035EJ` + `74HCT595D` | `Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm` + `SOIC-16` | **Upgrade 5 A cont. + TTL 3.3V→5V**: Infineon HITFET+ AEC-Q100, 35 mΩ, active clamp (~40 V), ~14 A limit, thermal shutdown, `74HCT595D` (`V_IH=2.0V`), EP = `OUT` |
 | Transceptor CAN + ESD | 1 + 1 | `TCAN1044AVDRQ1` + `PESD1CAN` | `SOIC-8` + `SOT-23` | **Mejora #7**: ESD ISO 10605 dedicado + jumper `J_CAN_TERM` `120Ω` (1206) |
 | USB-C + ESD | 1 + 1 | `USB_C_Receptacle_USB2.0` + `USBLC6-2SC6` | Estándar KiCad | `22Ω` serie, `5.1kΩ` CC1/CC2, `1N5819` en `VBUS` |
 | Conector Automotriz | 1 | `AMPSEAL 35-Pin` (`776164-1`) | `Connector_TE-Connectivity:TE_776164-1` | 35 pines asignados (ver Sección 5) |

@@ -12,11 +12,17 @@ stackup:
 
 pcb_dfm:
   # Restricciones PCBWay (4 capas estándar)
-  min_clearance_mm: 0.15            # 6 mil
+  min_clearance_mm: 0.15            # 6 mil (preservado en 1oz exterior para TSSOP-10 / VSSOP-8)
   min_trace_width_mm: 0.1524        # 6 mil mínimo absoluto
   signal_trace_width_mm: 0.20       # 8 mil para señales digitales / SPI / I2C
-  power_trace_width_min_mm: 1.50    # 1.5 mm a 2.5 mm + copper pours para HS_OUT, HB_OUT, VBAT_PWR
-  power_trace_width_max_mm: 2.50
+  ipc2152_netclasses_1oz_dT20C:
+    Power_20A_Pour_mm: 12.30        # Polígonos F.Cu + In2.Cu + B.Cu con stitching de vías 0.4/0.8 mm
+    Power_HS_7A5_mm: 3.50           # HS_OUT_1..4 (7.5 A continuos)
+    Power_HB_4A5_mm: 2.50           # HB_OUT_1A..2B (4.5 A cont / 10 A pico)
+    Power_LS_5A_mm: 2.20            # DIG_OUT_1..7 (5.0 A continuos) + isla térmica en B.Cu
+    Power_5V_3A5_mm: 1.50           # +5V Buck + plano In2.Cu
+    Power_3V3_1A_mm: 0.60           # +3V3 MCU
+    Power_5V_REF_mm: 0.40           # 5V_REF sensores (mínima caída IR)
   differential_pairs:
     usb_impedance_ohm: 90
     can_impedance_ohm: 120

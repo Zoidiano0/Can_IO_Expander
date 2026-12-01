@@ -29,7 +29,8 @@ manufacturing:
   scope: pcba  # Turnkey PCB + PCBA
   default_layers: 4
   board_thickness_mm: 1.6
-  copper_weight_oz: 1.0
+  outer_copper_oz: 1.0
+  inner_copper_oz: 1.0  # 1oz internas para baja impedancia EMI en PGND/VBAT_PROT y 0.15mm fine-pitch en F.Cu
   surface_finish: ENIG  # Recomendado para fine-pitch (TSSOP-10, QSOP-16, HTSSOP-24, TSDSO-14)
   units: mm
   no_substitution_for_automotive_q1: true

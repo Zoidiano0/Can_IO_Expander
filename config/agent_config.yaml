@@ -1,0 +1,43 @@
+# Configuración del agente KiCad -> PCBWay
+project:
+  name: esp32s3_auto_can_io_expander
+  title: "ESP32-S3 Automotive CAN I/O Expander"
+  revision: rev01
+  automotive_standards:
+    - ISO 7637-2
+    - ISO 16750-2
+    - AEC-Q100 (Grade 1/2)
+    - ISO 10605 (ESD +/-8kV contact, +/-15kV air)
+
+kicad:
+  # auto | native | flatpak
+  mode: auto
+  flatpak_app_id: org.kicad.KiCad
+  cli_binary: kicad-cli
+
+paths:
+  projects_dir: projects
+  hardware_dir: projects/esp32s3_auto_can_io_expander/hardware/kicad
+  scripts_dir: projects/esp32s3_auto_can_io_expander/scripts
+  manufacturing_dir: projects/esp32s3_auto_can_io_expander/manufacturing_pcbway
+  outputs_dir: outputs
+  pcbway_rules: config/pcbway_rules.yaml
+  requirements_doc: docs/requirements.md
+
+manufacturing:
+  target_vendor: pcbway
+  scope: pcba  # Turnkey PCB + PCBA
+  default_layers: 4
+  board_thickness_mm: 1.6
+  copper_weight_oz: 1.0
+  surface_finish: ENIG  # Recomendado para fine-pitch (TSSOP-10, QSOP-16, HTSSOP-24, TSDSO-14)
+  units: mm
+  no_substitution_for_automotive_q1: true
+
+workflow_gates:
+  require_pinout_audit: true
+  require_bom_mpn_check: true
+  require_erc_zero_errors: true
+  require_drc_zero_errors: true
+  require_schematic_pcb_parity: true
+  require_gerber_drill_bom_cpl_check: true

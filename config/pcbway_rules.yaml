@@ -1,0 +1,79 @@
+# Reglas DFM y PCBA de PCBWay — 4 Capas Automotriz (ESP32-S3 CAN I/O Expander)
+vendor: PCBWay
+service_mode: Turnkey_PCBA
+
+stackup:
+  layers: 4
+  layer_map:
+    F.Cu: "Señales de alta corriente y componentes principales"
+    In1.Cu: "Plano sólido e ininterrumpido de GND (con separación/Net-Tie PGND <-> AGND)"
+    In2.Cu: "Planos y rutas de alimentación (+3.3V, +5V, +5V_REF, +12V_PROT) y buses SPI/I2C"
+    B.Cu: "Retornos de potencia, vías térmicas y componentes menores"
+
+pcb_dfm:
+  # Restricciones PCBWay (4 capas estándar)
+  min_clearance_mm: 0.15            # 6 mil
+  min_trace_width_mm: 0.1524        # 6 mil mínimo absoluto
+  signal_trace_width_mm: 0.20       # 8 mil para señales digitales / SPI / I2C
+  power_trace_width_min_mm: 1.50    # 1.5 mm a 2.5 mm + copper pours para HS_OUT, HB_OUT, VBAT_PWR
+  power_trace_width_max_mm: 2.50
+  differential_pairs:
+    usb_impedance_ohm: 90
+    can_impedance_ohm: 120
+  min_via_drill_mm: 0.30
+  min_via_diameter_mm: 0.60
+  thermal_via_drill_mm: 0.30        # Matriz bajo Exposed Pads (LMR33630, BTS7008-2EPA, DRV8873SPWPRQ1)
+  min_board_edge_clearance_mm: 0.40 # Exigencia del proyecto (más segura que el 0.30 mm base)
+  min_silkscreen_width_mm: 0.15
+  min_silkscreen_height_mm: 1.00    # Exigencia del proyecto
+  solder_mask_expansion_mm: 0.05
+  ground_isolation:
+    separate_planes: [PGND, AGND]
+    star_point_method: Net-Tie cerca del pin de masa principal del conector AMPSEAL 35-Pin
+
+gerber_export:
+  layers:
+    - F.Cu
+    - In1.Cu
+    - In2.Cu
+    - B.Cu
+    - F.Paste
+    - B.Paste
+    - F.Silkscreen
+    - B.Silkscreen
+    - F.Mask
+    - B.Mask
+    - Edge.Cuts
+  use_protel_extensions: true
+  subtract_soldermask_from_silkscreen: true
+  plot_reference_designators: true
+  plot_values: false
+  drill_format: excellon
+  drill_units: mm
+  merge_pth_npth: false
+  zip_filename: gerbers.zip
+
+pcba:
+  bom:
+    filename: BOM_PCBWay.csv
+    required_columns:
+      - "Item #"
+      - "Designator"
+      - "Qty"
+      - "Manufacturer"
+      - "Mfg Part #"
+      - "Description / Value"
+      - "Package / Footprint"
+      - "Type (SMD/THT)"
+    strict_mpn_no_substitution: true
+  cpl:
+    filename: CPL_PCBWay.csv
+    units: mm
+    required_columns:
+      - "Designator"
+      - "Mid X"
+      - "Mid Y"
+      - "Layer"
+      - "Rotation"
+    exclude_dnp: true
+    smd_only: false

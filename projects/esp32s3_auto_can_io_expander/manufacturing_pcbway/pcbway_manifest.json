@@ -1,0 +1,20 @@
+{
+  "project": "esp32s3_auto_can_io_expander",
+  "vendor": "PCBWay",
+  "generated_at_utc": "2026-12-01T13:02:13.533538+00:00",
+  "artifacts": {
+    "gerbers_zip": "/home/zoid/Dev/kicad-pcbway-agent/outputs/esp32s3_auto_can_io_expander/rev01/gerbers.zip",
+    "cpl_csv": "/home/zoid/Dev/kicad-pcbway-agent/outputs/esp32s3_auto_can_io_expander/rev01/CPL_PCBWay.csv",
+    "bom_csv": "/home/zoid/Dev/kicad-pcbway-agent/outputs/esp32s3_auto_can_io_expander/rev01/BOM_PCBWay.csv"
+  },
+  "metadata": {
+    "revision": "rev01",
+    "bom_cpl_crosscheck": {
+      "ok": true,
+      "smd_bom_count": 186,
+      "cpl_count": 189,
+      "missing_mpn": [],
+      "missing_in_cpl": []
+    }
+  }
+}

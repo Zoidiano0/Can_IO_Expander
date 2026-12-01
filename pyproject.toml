@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kicad-pcbway-agent"
+version = "0.1.0"
+description = "Agente coordinador de proyectos KiCad para fabricación y ensamblaje (PCBA) en PCBWay"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+kicad-pcbway = "kicad_pcbway_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

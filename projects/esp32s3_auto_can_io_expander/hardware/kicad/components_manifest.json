@@ -1,0 +1,3008 @@
+[
+  {
+    "ref": "U_IDEAL1",
+    "value": "LM74700QDBVRQ1",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "manufacturer": "Texas Instruments",
+    "mpn": "LM74700QDBVRQ1",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_PROT",
+      "2": "PGND",
+      "3": "VBAT_PWR",
+      "4": "VBAT_PWR",
+      "5": "IDEAL_GATE",
+      "6": "IDEAL_VCAP"
+    }
+  },
+  {
+    "ref": "C_VCAP1",
+    "value": "100nF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "IDEAL_VCAP",
+      "2": "VBAT_PROT"
+    }
+  },
+  {
+    "ref": "Q_REV1",
+    "value": "SQJA60EP",
+    "footprint": "Package_TO_SOT_SMD:TDSON-8-1",
+    "manufacturer": "Vishay",
+    "mpn": "SQJA60EP-T1_GE3",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_PWR",
+      "2": "VBAT_PWR",
+      "3": "VBAT_PWR",
+      "4": "IDEAL_GATE",
+      "5": "VBAT_PROT",
+      "6": "VBAT_PROT",
+      "7": "VBAT_PROT",
+      "8": "VBAT_PROT"
+    }
+  },
+  {
+    "ref": "D_TVS1",
+    "value": "SMBJ26CA",
+    "footprint": "Diode_SMD:D_SMB",
+    "manufacturer": "Littelfuse",
+    "mpn": "SMBJ26CA",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_PROT",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "D_BUCK1",
+    "value": "SS54",
+    "footprint": "Diode_SMD:D_SMC",
+    "manufacturer": "ON Semiconductor",
+    "mpn": "SS54",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_BUCK_IN",
+      "2": "VBAT_PROT"
+    }
+  },
+  {
+    "ref": "C_IN1",
+    "value": "100uF 50V",
+    "footprint": "Capacitor_SMD:CP_Elec_10x10.5",
+    "manufacturer": "Nichicon",
+    "mpn": "UCW1H101MCL1GS",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_BUCK_IN",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "C_IN2",
+    "value": "10uF 50V X7R",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM31CR71H106KA03L",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_BUCK_IN",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "C_IN3",
+    "value": "100nF 50V X7R",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_BUCK_IN",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "U_BUCK1",
+    "value": "TPS54360BQDDARQ1",
+    "footprint": "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm",
+    "manufacturer": "Texas Instruments",
+    "mpn": "TPS54360BQDDARQ1",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "BUCK_BOOT",
+      "2": "VBAT_BUCK_IN",
+      "3": "BUCK_EN",
+      "4": "BUCK_RT",
+      "5": "BUCK_FB",
+      "6": "BUCK_COMP",
+      "7": "PGND",
+      "8": "BUCK_SW",
+      "9": "PGND"
+    }
+  },
+  {
+    "ref": "C_BOOT1",
+    "value": "100nF 16V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "BUCK_BOOT",
+      "2": "BUCK_SW"
+    }
+  },
+  {
+    "ref": "R_RT1",
+    "value": "200k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07200KL",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "BUCK_RT",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_COMP1",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "BUCK_COMP",
+      "2": "BUCK_COMP_RC"
+    }
+  },
+  {
+    "ref": "C_COMP1",
+    "value": "6.8nF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H682KA37D",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "BUCK_COMP_RC",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "C_COMP2",
+    "value": "47pF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM1885C1H470JA16D",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "BUCK_COMP",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "D_BUCK_FW1",
+    "value": "SS54",
+    "footprint": "Diode_SMD:D_SMC",
+    "manufacturer": "ON Semiconductor",
+    "mpn": "SS54",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "BUCK_SW",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "L_BUCK1",
+    "value": "10uH 4A",
+    "footprint": "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm",
+    "manufacturer": "Bourns",
+    "mpn": "SRP7028A-100M",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "BUCK_SW",
+      "2": "+5V"
+    }
+  },
+  {
+    "ref": "R_FB1",
+    "value": "105k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07105KL",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "+5V",
+      "2": "BUCK_FB"
+    }
+  },
+  {
+    "ref": "R_FB2",
+    "value": "20.0k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0720KL",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "BUCK_FB",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "C_5V1",
+    "value": "22uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM21BR71C226KE44L",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "+5V",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "C_5V2",
+    "value": "22uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM21BR71C226KE44L",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "+5V",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "D_5V_TVS1",
+    "value": "SMAJ5.0A",
+    "footprint": "Diode_SMD:D_SMA",
+    "manufacturer": "Littelfuse",
+    "mpn": "SMAJ5.0A",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "+5V",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "D_IGN_ESD1",
+    "value": "SMBJ26CA",
+    "footprint": "Diode_SMD:D_SMB",
+    "manufacturer": "Littelfuse",
+    "mpn": "SMBJ26CA",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "IGN_SW",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_IGN1",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0805FR-07100KL",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "IGN_SW",
+      "2": "BUCK_EN"
+    }
+  },
+  {
+    "ref": "R_IGN2",
+    "value": "33k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0733KL",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "BUCK_EN",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_IGN_S1",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "BUCK_EN",
+      "2": "IGN_SENSE"
+    }
+  },
+  {
+    "ref": "D_IGN_Z1",
+    "value": "BZX84-C3V3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BZX84-C3V3,215",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "IGN_SENSE",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_LDO_IN1",
+    "value": "10uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM21BR71C106KE22L",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "+5V",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "U_LDO1",
+    "value": "NCV1117ST33T3G",
+    "footprint": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+    "manufacturer": "ON Semiconductor",
+    "mpn": "NCV1117ST33T3G",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "+3V3",
+      "3": "+5V"
+    }
+  },
+  {
+    "ref": "C_3V3_1",
+    "value": "10uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM21BR71C106KE22L",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_3V3_2",
+    "value": "100nF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_3V3_TVS1",
+    "value": "SMAJ3.3A",
+    "footprint": "Diode_SMD:D_SMA",
+    "manufacturer": "Littelfuse",
+    "mpn": "SMAJ3.3A",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "U_REF5V1",
+    "value": "TPS7B4253QDDARQ1",
+    "footprint": "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm",
+    "manufacturer": "Texas Instruments",
+    "mpn": "TPS7B4253QDDARQ1",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "5V_REF",
+      "2": null,
+      "3": "AGND",
+      "4": "5V_REF",
+      "5": "+5V",
+      "6": "AGND",
+      "7": null,
+      "8": "VBAT_BUCK_IN",
+      "9": "AGND"
+    }
+  },
+  {
+    "ref": "C_REF5V1",
+    "value": "10uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM21BR71C106KE22L",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "5V_REF",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_REF5V_TVS1",
+    "value": "SMAJ5.0A",
+    "footprint": "Diode_SMD:D_SMA",
+    "manufacturer": "Littelfuse",
+    "mpn": "SMAJ5.0A",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "5V_REF",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "NT1",
+    "value": "Star_GND_Tie",
+    "footprint": "NetTie:NetTie-2_SMD_Pad2.0mm",
+    "manufacturer": "Generic",
+    "mpn": "NET-TIE-2MM",
+    "mount_type": "SMD",
+    "block": "POWER",
+    "dnp": false,
+    "nets": {
+      "1": "PGND",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "U_MCU1",
+    "value": "ESP32-S3-WROOM-1-N16R8",
+    "footprint": "RF_Module:ESP32-S3-WROOM-1",
+    "manufacturer": "Espressif",
+    "mpn": "ESP32-S3-WROOM-1-N16R8",
+    "mount_type": "SMD",
+    "block": "MCU",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "+3V3",
+      "3": "ESP_EN",
+      "4": "CAN_TX",
+      "5": "CAN_RX",
+      "6": "PULSE_1",
+      "7": "HS_PWM_1",
+      "8": "HS_PWM_2",
+      "9": "HS_PWM_3",
+      "10": "HS_PWM_4",
+      "11": "HB1_IN1",
+      "12": "I2C_SDA",
+      "13": "USB_DN_MCU",
+      "14": "USB_DP_MCU",
+      "15": "IGN_SENSE",
+      "16": null,
+      "17": "I2C_SCL",
+      "18": "SPI_SCLK",
+      "19": "SPI_MOSI",
+      "20": "SPI_MISO",
+      "21": "CS_SHIFT",
+      "22": "CS_HB1",
+      "23": "CS_HB2",
+      "24": "PULSE_3",
+      "25": "PULSE_4",
+      "26": null,
+      "27": "ESP_BOOT",
+      "28": null,
+      "29": null,
+      "30": null,
+      "31": "HB1_IN2",
+      "32": "HB2_IN1",
+      "33": "HB2_IN2",
+      "34": "HB_nFAULT",
+      "35": "PULSE_2",
+      "36": "UART_RXD0",
+      "37": "UART_TXD0",
+      "38": "HS34_IS",
+      "39": "HS12_IS",
+      "40": "AGND",
+      "41": "AGND"
+    }
+  },
+  {
+    "ref": "R_EN1",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "MCU",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "ESP_EN"
+    }
+  },
+  {
+    "ref": "C_EN1",
+    "value": "1uF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71C105KA64D",
+    "mount_type": "SMD",
+    "block": "MCU",
+    "dnp": false,
+    "nets": {
+      "1": "ESP_EN",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "SW_BOOT1",
+    "value": "BOOT",
+    "footprint": "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2",
+    "manufacturer": "C&K",
+    "mpn": "KMR211GLFS",
+    "mount_type": "SMD",
+    "block": "MCU",
+    "dnp": false,
+    "nets": {
+      "1": "ESP_BOOT",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_MCU1",
+    "value": "10uF",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM21BR71C106KE22L",
+    "mount_type": "SMD",
+    "block": "MCU",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_MCU2",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "MCU",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "J_UART1",
+    "value": "UART_DEBUG",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+    "manufacturer": "Amphenol",
+    "mpn": "68000-104HLF",
+    "mount_type": "THT",
+    "block": "MCU",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "AGND",
+      "3": "UART_TXD0",
+      "4": "UART_RXD0"
+    }
+  },
+  {
+    "ref": "U_CAN1",
+    "value": "TCAN1044AVDRQ1",
+    "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "manufacturer": "Texas Instruments",
+    "mpn": "TCAN1044AVDRQ1",
+    "mount_type": "SMD",
+    "block": "CAN",
+    "dnp": false,
+    "nets": {
+      "1": "CAN_TX",
+      "2": "AGND",
+      "3": "+5V",
+      "4": "CAN_RX",
+      "5": "+3V3",
+      "6": "CAN_L",
+      "7": "CAN_H",
+      "8": "AGND"
+    }
+  },
+  {
+    "ref": "D_CAN_ESD1",
+    "value": "PESD1CAN",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "PESD1CAN,215",
+    "mount_type": "SMD",
+    "block": "CAN",
+    "dnp": false,
+    "nets": {
+      "1": "CAN_H",
+      "2": "CAN_L",
+      "3": "PGND"
+    }
+  },
+  {
+    "ref": "R_CAN_TERM1",
+    "value": "120R 1206",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC1206FR-07120RL",
+    "mount_type": "SMD",
+    "block": "CAN",
+    "dnp": false,
+    "nets": {
+      "1": "CAN_H",
+      "2": "CAN_TERM_SW"
+    }
+  },
+  {
+    "ref": "J_CAN_TERM1",
+    "value": "CAN_120R",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "manufacturer": "Amphenol",
+    "mpn": "68000-102HLF",
+    "mount_type": "THT",
+    "block": "CAN",
+    "dnp": false,
+    "nets": {
+      "1": "CAN_TERM_SW",
+      "2": "CAN_L"
+    }
+  },
+  {
+    "ref": "J_USBC1",
+    "value": "USB4105-GF-A",
+    "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+    "manufacturer": "GCT",
+    "mpn": "USB4105-GF-A",
+    "mount_type": "SMD",
+    "block": "USB",
+    "dnp": false,
+    "nets": {
+      "A1": "AGND",
+      "A4": "USB_VBUS",
+      "A5": "USB_CC1",
+      "A6": "USB_DP_CON",
+      "A7": "USB_DN_CON",
+      "A8": null,
+      "A9": "USB_VBUS",
+      "A12": "AGND",
+      "B1": "AGND",
+      "B4": "USB_VBUS",
+      "B5": "USB_CC2",
+      "B6": "USB_DP_CON",
+      "B7": "USB_DN_CON",
+      "B8": null,
+      "B9": "USB_VBUS",
+      "B12": "AGND",
+      "S1": "PGND"
+    }
+  },
+  {
+    "ref": "D_USB_ESD1",
+    "value": "USBLC6-2SC6",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "manufacturer": "STMicroelectronics",
+    "mpn": "USBLC6-2SC6",
+    "mount_type": "SMD",
+    "block": "USB",
+    "dnp": false,
+    "nets": {
+      "1": "USB_DP_CON",
+      "2": "AGND",
+      "3": "USB_DN_CON",
+      "4": "USB_DN_PROT",
+      "5": "USB_VBUS",
+      "6": "USB_DP_PROT"
+    }
+  },
+  {
+    "ref": "R_USBDN1",
+    "value": "22R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0722RL",
+    "mount_type": "SMD",
+    "block": "USB",
+    "dnp": false,
+    "nets": {
+      "1": "USB_DN_PROT",
+      "2": "USB_DN_MCU"
+    }
+  },
+  {
+    "ref": "R_USBDP1",
+    "value": "22R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0722RL",
+    "mount_type": "SMD",
+    "block": "USB",
+    "dnp": false,
+    "nets": {
+      "1": "USB_DP_PROT",
+      "2": "USB_DP_MCU"
+    }
+  },
+  {
+    "ref": "R_CC1",
+    "value": "5.1k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-075K1L",
+    "mount_type": "SMD",
+    "block": "USB",
+    "dnp": false,
+    "nets": {
+      "1": "USB_CC1",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "R_CC2",
+    "value": "5.1k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-075K1L",
+    "mount_type": "SMD",
+    "block": "USB",
+    "dnp": false,
+    "nets": {
+      "1": "USB_CC2",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_VBUS1",
+    "value": "1N5819HW",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "manufacturer": "Diodes Inc.",
+    "mpn": "1N5819HW-7-F",
+    "mount_type": "SMD",
+    "block": "USB",
+    "dnp": false,
+    "nets": {
+      "1": "+5V",
+      "2": "USB_VBUS"
+    }
+  },
+  {
+    "ref": "U_I2C_LS1",
+    "value": "PCA9306DCUR",
+    "footprint": "Package_SO:VSSOP-8_2.3x2mm_P0.5mm",
+    "manufacturer": "Texas Instruments",
+    "mpn": "PCA9306DCUR",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "+3V3",
+      "3": "I2C_SCL",
+      "4": "I2C_SDA",
+      "5": "I2C_SDA_5V",
+      "6": "I2C_SCL_5V",
+      "7": "I2C_VREF2",
+      "8": "I2C_VREF2"
+    }
+  },
+  {
+    "ref": "R_I2C_EN1",
+    "value": "200k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07200KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "+5V",
+      "2": "I2C_VREF2"
+    }
+  },
+  {
+    "ref": "R_SDA3",
+    "value": "4.7k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-074K7L",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "I2C_SDA"
+    }
+  },
+  {
+    "ref": "R_SCL3",
+    "value": "4.7k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-074K7L",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "I2C_SCL"
+    }
+  },
+  {
+    "ref": "R_SDA5",
+    "value": "4.7k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-074K7L",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "+5V",
+      "2": "I2C_SDA_5V"
+    }
+  },
+  {
+    "ref": "R_SCL5",
+    "value": "4.7k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-074K7L",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "+5V",
+      "2": "I2C_SCL_5V"
+    }
+  },
+  {
+    "ref": "U_ADC1",
+    "value": "ADS1115QDGSRQ1 (0x48)",
+    "footprint": "Package_SO:TSSOP-10_3x3mm_P0.5mm",
+    "manufacturer": "Texas Instruments",
+    "mpn": "ADS1115QDGSRQ1",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": null,
+      "3": "AGND",
+      "4": "ADC_IN1",
+      "5": "ADC_IN2",
+      "6": "ADC_IN3",
+      "7": "ADC_IN4",
+      "8": "5V_REF",
+      "9": "I2C_SDA_5V",
+      "10": "I2C_SCL_5V"
+    }
+  },
+  {
+    "ref": "U_ADC2",
+    "value": "ADS1115QDGSRQ1 (0x49)",
+    "footprint": "Package_SO:TSSOP-10_3x3mm_P0.5mm",
+    "manufacturer": "Texas Instruments",
+    "mpn": "ADS1115QDGSRQ1",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "5V_REF",
+      "2": null,
+      "3": "AGND",
+      "4": "ADC_IN5",
+      "5": "ADC_IN6",
+      "6": "ADC_IN7",
+      "7": "ADC_IN8",
+      "8": "5V_REF",
+      "9": "I2C_SDA_5V",
+      "10": "I2C_SCL_5V"
+    }
+  },
+  {
+    "ref": "U_SR1",
+    "value": "74HC595D (NTC)",
+    "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+    "manufacturer": "Nexperia",
+    "mpn": "74HC595D,118",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_G2",
+      "2": "NTC_G3",
+      "3": "NTC_G4",
+      "4": "NTC_G5",
+      "5": "NTC_G6",
+      "6": "NTC_G7",
+      "7": "NTC_G8",
+      "8": "AGND",
+      "9": "SR_CHAIN",
+      "10": "+5V",
+      "11": "SPI_SCLK",
+      "12": "CS_SHIFT",
+      "13": "AGND",
+      "14": "SPI_MOSI",
+      "15": "NTC_G1",
+      "16": "+5V"
+    }
+  },
+  {
+    "ref": "R_AIN_S1",
+    "value": "10k 0805",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0805FR-0710KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AIN_1",
+      "2": "ADC_IN1"
+    }
+  },
+  {
+    "ref": "R_AIN_PD1",
+    "value": "180k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07180KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN1",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_AIN1",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN1",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_AIN1",
+    "value": "BAT54S",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BAT54S,215",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "5V_REF",
+      "3": "ADC_IN1"
+    }
+  },
+  {
+    "ref": "Q_NTC1",
+    "value": "DMG2305UX",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Diodes Inc.",
+    "mpn": "DMG2305UX-7",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_G1",
+      "2": "5V_REF",
+      "3": "NTC_SW1"
+    }
+  },
+  {
+    "ref": "R_NTC1",
+    "value": "2.49k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Vishay",
+    "mpn": "TNPW06032K49BEEA",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_SW1",
+      "2": "AIN_1"
+    }
+  },
+  {
+    "ref": "R_AIN_S2",
+    "value": "10k 0805",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0805FR-0710KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AIN_2",
+      "2": "ADC_IN2"
+    }
+  },
+  {
+    "ref": "R_AIN_PD2",
+    "value": "180k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07180KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN2",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_AIN2",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN2",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_AIN2",
+    "value": "BAT54S",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BAT54S,215",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "5V_REF",
+      "3": "ADC_IN2"
+    }
+  },
+  {
+    "ref": "Q_NTC2",
+    "value": "DMG2305UX",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Diodes Inc.",
+    "mpn": "DMG2305UX-7",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_G2",
+      "2": "5V_REF",
+      "3": "NTC_SW2"
+    }
+  },
+  {
+    "ref": "R_NTC2",
+    "value": "2.49k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Vishay",
+    "mpn": "TNPW06032K49BEEA",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_SW2",
+      "2": "AIN_2"
+    }
+  },
+  {
+    "ref": "R_AIN_S3",
+    "value": "10k 0805",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0805FR-0710KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AIN_3",
+      "2": "ADC_IN3"
+    }
+  },
+  {
+    "ref": "R_AIN_PD3",
+    "value": "180k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07180KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN3",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_AIN3",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN3",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_AIN3",
+    "value": "BAT54S",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BAT54S,215",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "5V_REF",
+      "3": "ADC_IN3"
+    }
+  },
+  {
+    "ref": "Q_NTC3",
+    "value": "DMG2305UX",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Diodes Inc.",
+    "mpn": "DMG2305UX-7",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_G3",
+      "2": "5V_REF",
+      "3": "NTC_SW3"
+    }
+  },
+  {
+    "ref": "R_NTC3",
+    "value": "2.49k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Vishay",
+    "mpn": "TNPW06032K49BEEA",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_SW3",
+      "2": "AIN_3"
+    }
+  },
+  {
+    "ref": "R_AIN_S4",
+    "value": "10k 0805",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0805FR-0710KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AIN_4",
+      "2": "ADC_IN4"
+    }
+  },
+  {
+    "ref": "R_AIN_PD4",
+    "value": "180k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07180KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN4",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_AIN4",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN4",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_AIN4",
+    "value": "BAT54S",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BAT54S,215",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "5V_REF",
+      "3": "ADC_IN4"
+    }
+  },
+  {
+    "ref": "Q_NTC4",
+    "value": "DMG2305UX",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Diodes Inc.",
+    "mpn": "DMG2305UX-7",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_G4",
+      "2": "5V_REF",
+      "3": "NTC_SW4"
+    }
+  },
+  {
+    "ref": "R_NTC4",
+    "value": "2.49k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Vishay",
+    "mpn": "TNPW06032K49BEEA",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_SW4",
+      "2": "AIN_4"
+    }
+  },
+  {
+    "ref": "R_AIN_S5",
+    "value": "10k 0805",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0805FR-0710KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AIN_5",
+      "2": "ADC_IN5"
+    }
+  },
+  {
+    "ref": "R_AIN_PD5",
+    "value": "180k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07180KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN5",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_AIN5",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN5",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_AIN5",
+    "value": "BAT54S",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BAT54S,215",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "5V_REF",
+      "3": "ADC_IN5"
+    }
+  },
+  {
+    "ref": "Q_NTC5",
+    "value": "DMG2305UX",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Diodes Inc.",
+    "mpn": "DMG2305UX-7",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_G5",
+      "2": "5V_REF",
+      "3": "NTC_SW5"
+    }
+  },
+  {
+    "ref": "R_NTC5",
+    "value": "2.49k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Vishay",
+    "mpn": "TNPW06032K49BEEA",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_SW5",
+      "2": "AIN_5"
+    }
+  },
+  {
+    "ref": "R_AIN_S6",
+    "value": "10k 0805",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0805FR-0710KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AIN_6",
+      "2": "ADC_IN6"
+    }
+  },
+  {
+    "ref": "R_AIN_PD6",
+    "value": "180k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07180KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN6",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_AIN6",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN6",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_AIN6",
+    "value": "BAT54S",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BAT54S,215",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "5V_REF",
+      "3": "ADC_IN6"
+    }
+  },
+  {
+    "ref": "Q_NTC6",
+    "value": "DMG2305UX",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Diodes Inc.",
+    "mpn": "DMG2305UX-7",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_G6",
+      "2": "5V_REF",
+      "3": "NTC_SW6"
+    }
+  },
+  {
+    "ref": "R_NTC6",
+    "value": "2.49k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Vishay",
+    "mpn": "TNPW06032K49BEEA",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_SW6",
+      "2": "AIN_6"
+    }
+  },
+  {
+    "ref": "R_AIN_S7",
+    "value": "10k 0805",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0805FR-0710KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AIN_7",
+      "2": "ADC_IN7"
+    }
+  },
+  {
+    "ref": "R_AIN_PD7",
+    "value": "180k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07180KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN7",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_AIN7",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN7",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_AIN7",
+    "value": "BAT54S",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BAT54S,215",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "5V_REF",
+      "3": "ADC_IN7"
+    }
+  },
+  {
+    "ref": "Q_NTC7",
+    "value": "DMG2305UX",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Diodes Inc.",
+    "mpn": "DMG2305UX-7",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_G7",
+      "2": "5V_REF",
+      "3": "NTC_SW7"
+    }
+  },
+  {
+    "ref": "R_NTC7",
+    "value": "2.49k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Vishay",
+    "mpn": "TNPW06032K49BEEA",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_SW7",
+      "2": "AIN_7"
+    }
+  },
+  {
+    "ref": "R_AIN_S8",
+    "value": "10k 0805",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0805FR-0710KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AIN_8",
+      "2": "ADC_IN8"
+    }
+  },
+  {
+    "ref": "R_AIN_PD8",
+    "value": "180k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07180KL",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN8",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_AIN8",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_IN8",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_AIN8",
+    "value": "BAT54S",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BAT54S,215",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "5V_REF",
+      "3": "ADC_IN8"
+    }
+  },
+  {
+    "ref": "Q_NTC8",
+    "value": "DMG2305UX",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Diodes Inc.",
+    "mpn": "DMG2305UX-7",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_G8",
+      "2": "5V_REF",
+      "3": "NTC_SW8"
+    }
+  },
+  {
+    "ref": "R_NTC8",
+    "value": "2.49k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Vishay",
+    "mpn": "TNPW06032K49BEEA",
+    "mount_type": "SMD",
+    "block": "ANALOG",
+    "dnp": false,
+    "nets": {
+      "1": "NTC_SW8",
+      "2": "AIN_8"
+    }
+  },
+  {
+    "ref": "U_VR1",
+    "value": "MAX9926UAEE/V+",
+    "footprint": "Package_SO:QSOP-16_3.9x4.9mm_P0.635mm",
+    "manufacturer": "Analog Devices",
+    "mpn": "MAX9926UAEE/V+",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "VR1_INP",
+      "2": "VR1_INN",
+      "3": "AGND",
+      "4": "AGND",
+      "5": "AGND",
+      "6": "AGND",
+      "7": "VR_OUT1",
+      "8": "AGND",
+      "9": "VR_OUT2",
+      "10": "AGND",
+      "11": "AGND",
+      "12": "AGND",
+      "13": "AGND",
+      "14": "VR2_INN",
+      "15": "VR2_INP",
+      "16": "+5V"
+    }
+  },
+  {
+    "ref": "R_VRP1",
+    "value": "33k 1206 HV",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC1206FR-0733KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "PULSE_1",
+      "2": "VR1_INP"
+    }
+  },
+  {
+    "ref": "R_VRN1",
+    "value": "33k 1206 HV",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC1206FR-0733KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "VR1_INN"
+    }
+  },
+  {
+    "ref": "R_PBYP1",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "PULSE_1",
+      "2": "DIG_P1"
+    }
+  },
+  {
+    "ref": "D_PBYP1",
+    "value": "BZX84-C3V3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BZX84-C3V3,215",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_P1",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "R_VR_PU1",
+    "value": "4.7k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-074K7L",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "VR_OUT1"
+    }
+  },
+  {
+    "ref": "R_VRP2",
+    "value": "33k 1206 HV",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC1206FR-0733KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "PULSE_2",
+      "2": "VR2_INP"
+    }
+  },
+  {
+    "ref": "R_VRN2",
+    "value": "33k 1206 HV",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC1206FR-0733KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "VR2_INN"
+    }
+  },
+  {
+    "ref": "R_PBYP2",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "PULSE_2",
+      "2": "DIG_P2"
+    }
+  },
+  {
+    "ref": "D_PBYP2",
+    "value": "BZX84-C3V3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BZX84-C3V3,215",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_P2",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "R_VR_PU2",
+    "value": "4.7k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-074K7L",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "VR_OUT2"
+    }
+  },
+  {
+    "ref": "U_VR2",
+    "value": "MAX9926UAEE/V+",
+    "footprint": "Package_SO:QSOP-16_3.9x4.9mm_P0.635mm",
+    "manufacturer": "Analog Devices",
+    "mpn": "MAX9926UAEE/V+",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "VR3_INP",
+      "2": "VR3_INN",
+      "3": "AGND",
+      "4": "AGND",
+      "5": "AGND",
+      "6": "AGND",
+      "7": "VR_OUT3",
+      "8": "AGND",
+      "9": "VR_OUT4",
+      "10": "AGND",
+      "11": "AGND",
+      "12": "AGND",
+      "13": "AGND",
+      "14": "VR4_INN",
+      "15": "VR4_INP",
+      "16": "+5V"
+    }
+  },
+  {
+    "ref": "R_VRP3",
+    "value": "33k 1206 HV",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC1206FR-0733KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "PULSE_3",
+      "2": "VR3_INP"
+    }
+  },
+  {
+    "ref": "R_VRN3",
+    "value": "33k 1206 HV",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC1206FR-0733KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "VR3_INN"
+    }
+  },
+  {
+    "ref": "R_PBYP3",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "PULSE_3",
+      "2": "DIG_P3"
+    }
+  },
+  {
+    "ref": "D_PBYP3",
+    "value": "BZX84-C3V3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BZX84-C3V3,215",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_P3",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "R_VR_PU3",
+    "value": "4.7k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-074K7L",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "VR_OUT3"
+    }
+  },
+  {
+    "ref": "R_VRP4",
+    "value": "33k 1206 HV",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC1206FR-0733KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "PULSE_4",
+      "2": "VR4_INP"
+    }
+  },
+  {
+    "ref": "R_VRN4",
+    "value": "33k 1206 HV",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC1206FR-0733KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "AGND",
+      "2": "VR4_INN"
+    }
+  },
+  {
+    "ref": "R_PBYP4",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "PULSE_4",
+      "2": "DIG_P4"
+    }
+  },
+  {
+    "ref": "D_PBYP4",
+    "value": "BZX84-C3V3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BZX84-C3V3,215",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_P4",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "R_VR_PU4",
+    "value": "4.7k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-074K7L",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "VR_OUT4"
+    }
+  },
+  {
+    "ref": "SW_PULSE_MODE1",
+    "value": "VR/HALL_BYPASS",
+    "footprint": "Button_Switch_SMD:SW_DIP_SPSTx04_Slide_6.7x11.72mm_W6.73mm_P2.54mm_LowProfile_JPin",
+    "manufacturer": "CTS",
+    "mpn": "218-4LPST",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_P1",
+      "2": "DIG_P2",
+      "3": "DIG_P3",
+      "4": "DIG_P4",
+      "8": "PULSE_1",
+      "7": "PULSE_2",
+      "6": "PULSE_3",
+      "5": "PULSE_4"
+    }
+  },
+  {
+    "ref": "R_VROUT1",
+    "value": "1k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-071KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "VR_OUT1",
+      "2": "PULSE_1"
+    }
+  },
+  {
+    "ref": "R_VROUT2",
+    "value": "1k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-071KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "VR_OUT2",
+      "2": "PULSE_2"
+    }
+  },
+  {
+    "ref": "R_VROUT3",
+    "value": "1k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-071KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "VR_OUT3",
+      "2": "PULSE_3"
+    }
+  },
+  {
+    "ref": "R_VROUT4",
+    "value": "1k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-071KL",
+    "mount_type": "SMD",
+    "block": "PULSE",
+    "dnp": false,
+    "nets": {
+      "1": "VR_OUT4",
+      "2": "PULSE_4"
+    }
+  },
+  {
+    "ref": "U_HS1",
+    "value": "BTS7008-2EPA",
+    "footprint": "Package_SO:Infineon_PG-TSDSO-14-22",
+    "manufacturer": "Infineon",
+    "mpn": "BTS7008-2EPA",
+    "mount_type": "SMD",
+    "block": "HIGHSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "PGND",
+      "2": "HS_PWM_1",
+      "3": "+3V3",
+      "4": "HS12_IS",
+      "5": "BTS7008_DSEL",
+      "6": "HS_PWM_2",
+      "7": null,
+      "8": "HS_OUT_2",
+      "9": "HS_OUT_2",
+      "10": "HS_OUT_2",
+      "11": null,
+      "12": "HS_OUT_1",
+      "13": "HS_OUT_1",
+      "14": "HS_OUT_1",
+      "15": "VBAT_PROT"
+    }
+  },
+  {
+    "ref": "R_IS1",
+    "value": "1k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-071KL",
+    "mount_type": "SMD",
+    "block": "HIGHSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "HS12_IS",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_IS1",
+    "value": "BZX84-C3V3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BZX84-C3V3,215",
+    "mount_type": "SMD",
+    "block": "HIGHSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "HS12_IS",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_HS1",
+    "value": "100nF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "HIGHSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_PROT",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "U_HS2",
+    "value": "BTS7008-2EPA",
+    "footprint": "Package_SO:Infineon_PG-TSDSO-14-22",
+    "manufacturer": "Infineon",
+    "mpn": "BTS7008-2EPA",
+    "mount_type": "SMD",
+    "block": "HIGHSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "PGND",
+      "2": "HS_PWM_3",
+      "3": "+3V3",
+      "4": "HS34_IS",
+      "5": "BTS7008_DSEL",
+      "6": "HS_PWM_4",
+      "7": null,
+      "8": "HS_OUT_4",
+      "9": "HS_OUT_4",
+      "10": "HS_OUT_4",
+      "11": null,
+      "12": "HS_OUT_3",
+      "13": "HS_OUT_3",
+      "14": "HS_OUT_3",
+      "15": "VBAT_PROT"
+    }
+  },
+  {
+    "ref": "R_IS2",
+    "value": "1k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-071KL",
+    "mount_type": "SMD",
+    "block": "HIGHSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "HS34_IS",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "D_IS2",
+    "value": "BZX84-C3V3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "manufacturer": "Nexperia",
+    "mpn": "BZX84-C3V3,215",
+    "mount_type": "SMD",
+    "block": "HIGHSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "HS34_IS",
+      "2": "AGND"
+    }
+  },
+  {
+    "ref": "C_HS2",
+    "value": "100nF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H104KA57D",
+    "mount_type": "SMD",
+    "block": "HIGHSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_PROT",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "U_HB1",
+    "value": "DRV8873SPWPRQ1",
+    "footprint": "Package_SO:HTSSOP-24-1EP_4.4x7.8mm_P0.65mm_EP3.2x5mm",
+    "manufacturer": "Texas Instruments",
+    "mpn": "DRV8873SPWPRQ1",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_PROT",
+      "2": "VBAT_PROT",
+      "3": "HB1_CPH",
+      "4": "HB1_CPL",
+      "5": "HB1_VCP",
+      "6": "PGND",
+      "7": "HB1_DVDD",
+      "8": "+3V3",
+      "9": "PGND",
+      "10": "HB_nFAULT",
+      "11": "CS_HB1",
+      "12": "SPI_SCLK",
+      "13": "SPI_MOSI",
+      "14": "SPI_MISO",
+      "15": "HB1_IN1",
+      "16": "HB1_IN2",
+      "17": "HB1_IP1",
+      "18": "HB1_IP2",
+      "19": "PGND",
+      "20": "HB_OUT_1A",
+      "21": "HB_OUT_1A",
+      "22": "HB_OUT_1B",
+      "23": "HB_OUT_1B",
+      "24": "PGND",
+      "25": "PGND"
+    }
+  },
+  {
+    "ref": "C_HB1_CP1",
+    "value": "47nF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H473KA55D",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "HB1_CPH",
+      "2": "HB1_CPL"
+    }
+  },
+  {
+    "ref": "C_HB1_VCP1",
+    "value": "1uF 16V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71C105KA64D",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "HB1_VCP",
+      "2": "VBAT_PROT"
+    }
+  },
+  {
+    "ref": "C_HB1_DVDD1",
+    "value": "1uF 16V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71C105KA64D",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "HB1_DVDD",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_HB1_IP1",
+    "value": "1.5k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-071K5L",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "HB1_IP1",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_HB1_IP2",
+    "value": "1.5k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-071K5L",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "HB1_IP2",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "C_HB1_BULK1",
+    "value": "100uF 50V",
+    "footprint": "Capacitor_SMD:CP_Elec_10x10.5",
+    "manufacturer": "Nichicon",
+    "mpn": "UCW1H101MCL1GS",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_PROT",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "U_HB2",
+    "value": "DRV8873SPWPRQ1",
+    "footprint": "Package_SO:HTSSOP-24-1EP_4.4x7.8mm_P0.65mm_EP3.2x5mm",
+    "manufacturer": "Texas Instruments",
+    "mpn": "DRV8873SPWPRQ1",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_PROT",
+      "2": "VBAT_PROT",
+      "3": "HB2_CPH",
+      "4": "HB2_CPL",
+      "5": "HB2_VCP",
+      "6": "PGND",
+      "7": "HB2_DVDD",
+      "8": "+3V3",
+      "9": "PGND",
+      "10": "HB_nFAULT",
+      "11": "CS_HB2",
+      "12": "SPI_SCLK",
+      "13": "SPI_MOSI",
+      "14": "SPI_MISO",
+      "15": "HB2_IN1",
+      "16": "HB2_IN2",
+      "17": "HB2_IP1",
+      "18": "HB2_IP2",
+      "19": "PGND",
+      "20": "HB_OUT_2A",
+      "21": "HB_OUT_2A",
+      "22": "HB_OUT_2B",
+      "23": "HB_OUT_2B",
+      "24": "PGND",
+      "25": "PGND"
+    }
+  },
+  {
+    "ref": "C_HB2_CP1",
+    "value": "47nF 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71H473KA55D",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "HB2_CPH",
+      "2": "HB2_CPL"
+    }
+  },
+  {
+    "ref": "C_HB2_VCP1",
+    "value": "1uF 16V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71C105KA64D",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "HB2_VCP",
+      "2": "VBAT_PROT"
+    }
+  },
+  {
+    "ref": "C_HB2_DVDD1",
+    "value": "1uF 16V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "manufacturer": "Murata",
+    "mpn": "GCM188R71C105KA64D",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "HB2_DVDD",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_HB2_IP1",
+    "value": "1.5k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-071K5L",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "HB2_IP1",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_HB2_IP2",
+    "value": "1.5k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-071K5L",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "HB2_IP2",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "C_HB2_BULK1",
+    "value": "100uF 50V",
+    "footprint": "Capacitor_SMD:CP_Elec_10x10.5",
+    "manufacturer": "Nichicon",
+    "mpn": "UCW1H101MCL1GS",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_PROT",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_NFAULT1",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "HBRIDGE",
+    "dnp": false,
+    "nets": {
+      "1": "+3V3",
+      "2": "HB_nFAULT"
+    }
+  },
+  {
+    "ref": "U_SR2",
+    "value": "74HC595D (DIG+DSEL)",
+    "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+    "manufacturer": "Nexperia",
+    "mpn": "74HC595D,118",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_IN2",
+      "2": "DIG_IN3",
+      "3": "DIG_IN4",
+      "4": "DIG_IN5",
+      "5": "DIG_IN6",
+      "6": "DIG_IN7",
+      "7": "BTS7008_DSEL",
+      "8": "PGND",
+      "9": null,
+      "10": "+5V",
+      "11": "SPI_SCLK",
+      "12": "CS_SHIFT",
+      "13": "PGND",
+      "14": "SR_CHAIN",
+      "15": "DIG_IN1",
+      "16": "+5V"
+    }
+  },
+  {
+    "ref": "R_LSG1",
+    "value": "100R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100RL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_IN1",
+      "2": "DIG_G1"
+    }
+  },
+  {
+    "ref": "R_LSPD1",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G1",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_SRP1",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "LS_SRP1",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "U_LS1",
+    "value": "BTF3035EJ",
+    "footprint": "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm",
+    "manufacturer": "Infineon",
+    "mpn": "BTF3035EJXUMA1",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G1",
+      "2": "+5V",
+      "3": "HB_nFAULT",
+      "4": "LS_SRP1",
+      "5": "+5V",
+      "6": "PGND",
+      "7": "PGND",
+      "8": "PGND",
+      "9": "DIG_OUT_1"
+    }
+  },
+  {
+    "ref": "R_LSG2",
+    "value": "100R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100RL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_IN2",
+      "2": "DIG_G2"
+    }
+  },
+  {
+    "ref": "R_LSPD2",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G2",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_SRP2",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "LS_SRP2",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "U_LS2",
+    "value": "BTF3035EJ",
+    "footprint": "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm",
+    "manufacturer": "Infineon",
+    "mpn": "BTF3035EJXUMA1",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G2",
+      "2": "+5V",
+      "3": "HB_nFAULT",
+      "4": "LS_SRP2",
+      "5": "+5V",
+      "6": "PGND",
+      "7": "PGND",
+      "8": "PGND",
+      "9": "DIG_OUT_2"
+    }
+  },
+  {
+    "ref": "R_LSG3",
+    "value": "100R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100RL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_IN3",
+      "2": "DIG_G3"
+    }
+  },
+  {
+    "ref": "R_LSPD3",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G3",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_SRP3",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "LS_SRP3",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "U_LS3",
+    "value": "BTF3035EJ",
+    "footprint": "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm",
+    "manufacturer": "Infineon",
+    "mpn": "BTF3035EJXUMA1",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G3",
+      "2": "+5V",
+      "3": "HB_nFAULT",
+      "4": "LS_SRP3",
+      "5": "+5V",
+      "6": "PGND",
+      "7": "PGND",
+      "8": "PGND",
+      "9": "DIG_OUT_3"
+    }
+  },
+  {
+    "ref": "R_LSG4",
+    "value": "100R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100RL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_IN4",
+      "2": "DIG_G4"
+    }
+  },
+  {
+    "ref": "R_LSPD4",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G4",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_SRP4",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "LS_SRP4",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "U_LS4",
+    "value": "BTF3035EJ",
+    "footprint": "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm",
+    "manufacturer": "Infineon",
+    "mpn": "BTF3035EJXUMA1",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G4",
+      "2": "+5V",
+      "3": "HB_nFAULT",
+      "4": "LS_SRP4",
+      "5": "+5V",
+      "6": "PGND",
+      "7": "PGND",
+      "8": "PGND",
+      "9": "DIG_OUT_4"
+    }
+  },
+  {
+    "ref": "R_LSG5",
+    "value": "100R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100RL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_IN5",
+      "2": "DIG_G5"
+    }
+  },
+  {
+    "ref": "R_LSPD5",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G5",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_SRP5",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "LS_SRP5",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "U_LS5",
+    "value": "BTF3035EJ",
+    "footprint": "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm",
+    "manufacturer": "Infineon",
+    "mpn": "BTF3035EJXUMA1",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G5",
+      "2": "+5V",
+      "3": "HB_nFAULT",
+      "4": "LS_SRP5",
+      "5": "+5V",
+      "6": "PGND",
+      "7": "PGND",
+      "8": "PGND",
+      "9": "DIG_OUT_5"
+    }
+  },
+  {
+    "ref": "R_LSG6",
+    "value": "100R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100RL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_IN6",
+      "2": "DIG_G6"
+    }
+  },
+  {
+    "ref": "R_LSPD6",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G6",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_SRP6",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "LS_SRP6",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "U_LS6",
+    "value": "BTF3035EJ",
+    "footprint": "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm",
+    "manufacturer": "Infineon",
+    "mpn": "BTF3035EJXUMA1",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G6",
+      "2": "+5V",
+      "3": "HB_nFAULT",
+      "4": "LS_SRP6",
+      "5": "+5V",
+      "6": "PGND",
+      "7": "PGND",
+      "8": "PGND",
+      "9": "DIG_OUT_6"
+    }
+  },
+  {
+    "ref": "R_LSG7",
+    "value": "100R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100RL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_IN7",
+      "2": "DIG_G7"
+    }
+  },
+  {
+    "ref": "R_LSPD7",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-07100KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G7",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "R_SRP7",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "manufacturer": "Yageo",
+    "mpn": "AC0603FR-0710KL",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "LS_SRP7",
+      "2": "PGND"
+    }
+  },
+  {
+    "ref": "U_LS7",
+    "value": "BTF3035EJ",
+    "footprint": "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm",
+    "manufacturer": "Infineon",
+    "mpn": "BTF3035EJXUMA1",
+    "mount_type": "SMD",
+    "block": "LOWSIDE",
+    "dnp": false,
+    "nets": {
+      "1": "DIG_G7",
+      "2": "+5V",
+      "3": "HB_nFAULT",
+      "4": "LS_SRP7",
+      "5": "+5V",
+      "6": "PGND",
+      "7": "PGND",
+      "8": "PGND",
+      "9": "DIG_OUT_7"
+    }
+  },
+  {
+    "ref": "J_AMPSEAL1",
+    "value": "TE_776164-1",
+    "footprint": "Automotive_Local:TE_AMPSEAL_776164-1_35Pin",
+    "manufacturer": "TE Connectivity",
+    "mpn": "776164-1",
+    "mount_type": "THT",
+    "block": "CONNECTOR",
+    "dnp": false,
+    "nets": {
+      "1": "VBAT_PWR",
+      "2": "VBAT_PWR",
+      "3": "PGND",
+      "4": "IGN_SW",
+      "5": "5V_REF",
+      "6": "AGND",
+      "7": "CAN_H",
+      "8": "CAN_L",
+      "9": "AIN_1",
+      "10": "AIN_2",
+      "11": "AIN_3",
+      "12": "AIN_4",
+      "13": "AIN_5",
+      "14": "AIN_6",
+      "15": "AIN_7",
+      "16": "AIN_8",
+      "17": "PULSE_1",
+      "18": "PULSE_2",
+      "19": "PULSE_3",
+      "20": "PULSE_4",
+      "21": "HS_OUT_1",
+      "22": "HS_OUT_2",
+      "23": "HS_OUT_3",
+      "24": "HS_OUT_4",
+      "25": "HB_OUT_1A",
+      "26": "HB_OUT_1B",
+      "27": "HB_OUT_2A",
+      "28": "HB_OUT_2B",
+      "29": "DIG_OUT_1",
+      "30": "DIG_OUT_2",
+      "31": "DIG_OUT_3",
+      "32": "DIG_OUT_4",
+      "33": "DIG_OUT_5",
+      "34": "DIG_OUT_6",
+      "35": "DIG_OUT_7"
+    }
+  }
+]

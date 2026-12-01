@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Automotive_Local")(type "KiCad")(uri "${KIPRJMOD}/libs/Automotive_Local.pretty")(options "")(descr "Local automotive footprints (AMPSEAL 35-Pin)"))
+)
